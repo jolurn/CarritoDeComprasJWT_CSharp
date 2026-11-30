@@ -1,0 +1,6 @@
+@CarritoDeComprasJWT_HostAddress = http://localhost:5012
+
+GET {{CarritoDeComprasJWT_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,30 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Infrastructure.Migrations
+  commentId: N:Carrito.Infrastructure.Migrations
+  id: Carrito.Infrastructure.Migrations
+  children:
+  - Carrito.Infrastructure.Migrations.AgregarCategoria
+  - Carrito.Infrastructure.Migrations.SoftDeleteRol
+  langs:
+  - csharp
+  - vb
+  name: Carrito.Infrastructure.Migrations
+  nameWithType: Carrito.Infrastructure.Migrations
+  fullName: Carrito.Infrastructure.Migrations
+  type: Namespace
+  assemblies:
+  - Carrito.Infrastructure
+references:
+- uid: Carrito.Infrastructure.Migrations.AgregarCategoria
+  commentId: T:Carrito.Infrastructure.Migrations.AgregarCategoria
+  href: Carrito.Infrastructure.Migrations.AgregarCategoria.html
+  name: AgregarCategoria
+  nameWithType: AgregarCategoria
+  fullName: Carrito.Infrastructure.Migrations.AgregarCategoria
+- uid: Carrito.Infrastructure.Migrations.SoftDeleteRol
+  commentId: T:Carrito.Infrastructure.Migrations.SoftDeleteRol
+  href: Carrito.Infrastructure.Migrations.SoftDeleteRol.html
+  name: SoftDeleteRol
+  nameWithType: SoftDeleteRol
+  fullName: Carrito.Infrastructure.Migrations.SoftDeleteRol

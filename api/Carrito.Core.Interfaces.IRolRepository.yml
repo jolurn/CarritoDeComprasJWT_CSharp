@@ -1,0 +1,475 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Interfaces.IRolRepository
+  commentId: T:Carrito.Core.Interfaces.IRolRepository
+  id: IRolRepository
+  parent: Carrito.Core.Interfaces
+  children:
+  - Carrito.Core.Interfaces.IRolRepository.ActualizarAsync(Carrito.Core.Models.Rol)
+  - Carrito.Core.Interfaces.IRolRepository.CrearAsync(Carrito.Core.Models.Rol)
+  - Carrito.Core.Interfaces.IRolRepository.EliminarLogicoAsync(System.Int32)
+  - Carrito.Core.Interfaces.IRolRepository.ObtenerPorIdAsync(System.Int32)
+  - Carrito.Core.Interfaces.IRolRepository.ObtenerTodosAsync
+  langs:
+  - csharp
+  - vb
+  name: IRolRepository
+  nameWithType: IRolRepository
+  fullName: Carrito.Core.Interfaces.IRolRepository
+  type: Interface
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IRolRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: IRolRepository
+    path: Carrito.Core/Interfaces/IRolRepository.cs
+    startLine: 7
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: public interface IRolRepository
+    content.vb: Public Interface IRolRepository
+  derivedClasses:
+  - Carrito.Infrastructure.Repositories.RolRepository
+- uid: Carrito.Core.Interfaces.IRolRepository.ObtenerTodosAsync
+  commentId: M:Carrito.Core.Interfaces.IRolRepository.ObtenerTodosAsync
+  id: ObtenerTodosAsync
+  parent: Carrito.Core.Interfaces.IRolRepository
+  langs:
+  - csharp
+  - vb
+  name: ObtenerTodosAsync()
+  nameWithType: IRolRepository.ObtenerTodosAsync()
+  fullName: Carrito.Core.Interfaces.IRolRepository.ObtenerTodosAsync()
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IRolRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ObtenerTodosAsync
+    path: Carrito.Core/Interfaces/IRolRepository.cs
+    startLine: 9
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<IEnumerable<Rol>> ObtenerTodosAsync()
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{Carrito.Core.Models.Rol}}
+    content.vb: Function ObtenerTodosAsync() As Task(Of IEnumerable(Of Rol))
+  overload: Carrito.Core.Interfaces.IRolRepository.ObtenerTodosAsync*
+- uid: Carrito.Core.Interfaces.IRolRepository.ObtenerPorIdAsync(System.Int32)
+  commentId: M:Carrito.Core.Interfaces.IRolRepository.ObtenerPorIdAsync(System.Int32)
+  id: ObtenerPorIdAsync(System.Int32)
+  parent: Carrito.Core.Interfaces.IRolRepository
+  langs:
+  - csharp
+  - vb
+  name: ObtenerPorIdAsync(int)
+  nameWithType: IRolRepository.ObtenerPorIdAsync(int)
+  fullName: Carrito.Core.Interfaces.IRolRepository.ObtenerPorIdAsync(int)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IRolRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ObtenerPorIdAsync
+    path: Carrito.Core/Interfaces/IRolRepository.cs
+    startLine: 10
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<Rol?> ObtenerPorIdAsync(int id)
+    parameters:
+    - id: id
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{Carrito.Core.Models.Rol}
+    content.vb: Function ObtenerPorIdAsync(id As Integer) As Task(Of Rol)
+  overload: Carrito.Core.Interfaces.IRolRepository.ObtenerPorIdAsync*
+  nameWithType.vb: IRolRepository.ObtenerPorIdAsync(Integer)
+  fullName.vb: Carrito.Core.Interfaces.IRolRepository.ObtenerPorIdAsync(Integer)
+  name.vb: ObtenerPorIdAsync(Integer)
+- uid: Carrito.Core.Interfaces.IRolRepository.CrearAsync(Carrito.Core.Models.Rol)
+  commentId: M:Carrito.Core.Interfaces.IRolRepository.CrearAsync(Carrito.Core.Models.Rol)
+  id: CrearAsync(Carrito.Core.Models.Rol)
+  parent: Carrito.Core.Interfaces.IRolRepository
+  langs:
+  - csharp
+  - vb
+  name: CrearAsync(Rol)
+  nameWithType: IRolRepository.CrearAsync(Rol)
+  fullName: Carrito.Core.Interfaces.IRolRepository.CrearAsync(Carrito.Core.Models.Rol)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IRolRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: CrearAsync
+    path: Carrito.Core/Interfaces/IRolRepository.cs
+    startLine: 11
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<Rol> CrearAsync(Rol rol)
+    parameters:
+    - id: rol
+      type: Carrito.Core.Models.Rol
+    return:
+      type: System.Threading.Tasks.Task{Carrito.Core.Models.Rol}
+    content.vb: Function CrearAsync(rol As Rol) As Task(Of Rol)
+  overload: Carrito.Core.Interfaces.IRolRepository.CrearAsync*
+- uid: Carrito.Core.Interfaces.IRolRepository.ActualizarAsync(Carrito.Core.Models.Rol)
+  commentId: M:Carrito.Core.Interfaces.IRolRepository.ActualizarAsync(Carrito.Core.Models.Rol)
+  id: ActualizarAsync(Carrito.Core.Models.Rol)
+  parent: Carrito.Core.Interfaces.IRolRepository
+  langs:
+  - csharp
+  - vb
+  name: ActualizarAsync(Rol)
+  nameWithType: IRolRepository.ActualizarAsync(Rol)
+  fullName: Carrito.Core.Interfaces.IRolRepository.ActualizarAsync(Carrito.Core.Models.Rol)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IRolRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ActualizarAsync
+    path: Carrito.Core/Interfaces/IRolRepository.cs
+    startLine: 12
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<bool> ActualizarAsync(Rol rol)
+    parameters:
+    - id: rol
+      type: Carrito.Core.Models.Rol
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Function ActualizarAsync(rol As Rol) As Task(Of Boolean)
+  overload: Carrito.Core.Interfaces.IRolRepository.ActualizarAsync*
+- uid: Carrito.Core.Interfaces.IRolRepository.EliminarLogicoAsync(System.Int32)
+  commentId: M:Carrito.Core.Interfaces.IRolRepository.EliminarLogicoAsync(System.Int32)
+  id: EliminarLogicoAsync(System.Int32)
+  parent: Carrito.Core.Interfaces.IRolRepository
+  langs:
+  - csharp
+  - vb
+  name: EliminarLogicoAsync(int)
+  nameWithType: IRolRepository.EliminarLogicoAsync(int)
+  fullName: Carrito.Core.Interfaces.IRolRepository.EliminarLogicoAsync(int)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IRolRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: EliminarLogicoAsync
+    path: Carrito.Core/Interfaces/IRolRepository.cs
+    startLine: 13
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<bool> EliminarLogicoAsync(int id)
+    parameters:
+    - id: id
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Function EliminarLogicoAsync(id As Integer) As Task(Of Boolean)
+  overload: Carrito.Core.Interfaces.IRolRepository.EliminarLogicoAsync*
+  nameWithType.vb: IRolRepository.EliminarLogicoAsync(Integer)
+  fullName.vb: Carrito.Core.Interfaces.IRolRepository.EliminarLogicoAsync(Integer)
+  name.vb: EliminarLogicoAsync(Integer)
+references:
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+- uid: Carrito.Core.Interfaces.IRolRepository.ObtenerTodosAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IRolRepository.ObtenerTodosAsync
+  href: Carrito.Core.Interfaces.IRolRepository.html#Carrito_Core_Interfaces_IRolRepository_ObtenerTodosAsync
+  name: ObtenerTodosAsync
+  nameWithType: IRolRepository.ObtenerTodosAsync
+  fullName: Carrito.Core.Interfaces.IRolRepository.ObtenerTodosAsync
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{Carrito.Core.Models.Rol}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{Carrito.Core.Models.Rol}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<IEnumerable<Rol>>
+  nameWithType: Task<IEnumerable<Rol>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.IEnumerable<Carrito.Core.Models.Rol>>
+  nameWithType.vb: Task(Of IEnumerable(Of Rol))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.IEnumerable(Of Carrito.Core.Models.Rol))
+  name.vb: Task(Of IEnumerable(Of Rol))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: Carrito.Core.Models.Rol
+    name: Rol
+    href: Carrito.Core.Models.Rol.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Carrito.Core.Models.Rol
+    name: Rol
+    href: Carrito.Core.Models.Rol.html
+  - name: )
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: Carrito.Core.Interfaces.IRolRepository.ObtenerPorIdAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IRolRepository.ObtenerPorIdAsync
+  href: Carrito.Core.Interfaces.IRolRepository.html#Carrito_Core_Interfaces_IRolRepository_ObtenerPorIdAsync_System_Int32_
+  name: ObtenerPorIdAsync
+  nameWithType: IRolRepository.ObtenerPorIdAsync
+  fullName: Carrito.Core.Interfaces.IRolRepository.ObtenerPorIdAsync
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Threading.Tasks.Task{Carrito.Core.Models.Rol}
+  commentId: T:System.Threading.Tasks.Task{Carrito.Core.Models.Rol}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<Rol>
+  nameWithType: Task<Rol>
+  fullName: System.Threading.Tasks.Task<Carrito.Core.Models.Rol>
+  nameWithType.vb: Task(Of Rol)
+  fullName.vb: System.Threading.Tasks.Task(Of Carrito.Core.Models.Rol)
+  name.vb: Task(Of Rol)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Carrito.Core.Models.Rol
+    name: Rol
+    href: Carrito.Core.Models.Rol.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Carrito.Core.Models.Rol
+    name: Rol
+    href: Carrito.Core.Models.Rol.html
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Carrito.Core.Interfaces.IRolRepository.CrearAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IRolRepository.CrearAsync
+  href: Carrito.Core.Interfaces.IRolRepository.html#Carrito_Core_Interfaces_IRolRepository_CrearAsync_Carrito_Core_Models_Rol_
+  name: CrearAsync
+  nameWithType: IRolRepository.CrearAsync
+  fullName: Carrito.Core.Interfaces.IRolRepository.CrearAsync
+- uid: Carrito.Core.Models.Rol
+  commentId: T:Carrito.Core.Models.Rol
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.Rol.html
+  name: Rol
+  nameWithType: Rol
+  fullName: Carrito.Core.Models.Rol
+- uid: Carrito.Core.Models
+  commentId: N:Carrito.Core.Models
+  name: Carrito.Core.Models
+  nameWithType: Carrito.Core.Models
+  fullName: Carrito.Core.Models
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Models
+    name: Models
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Models
+    name: Models
+- uid: Carrito.Core.Interfaces.IRolRepository.ActualizarAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IRolRepository.ActualizarAsync
+  href: Carrito.Core.Interfaces.IRolRepository.html#Carrito_Core_Interfaces_IRolRepository_ActualizarAsync_Carrito_Core_Models_Rol_
+  name: ActualizarAsync
+  nameWithType: IRolRepository.ActualizarAsync
+  fullName: Carrito.Core.Interfaces.IRolRepository.ActualizarAsync
+- uid: System.Threading.Tasks.Task{System.Boolean}
+  commentId: T:System.Threading.Tasks.Task{System.Boolean}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<bool>
+  nameWithType: Task<bool>
+  fullName: System.Threading.Tasks.Task<bool>
+  nameWithType.vb: Task(Of Boolean)
+  fullName.vb: System.Threading.Tasks.Task(Of Boolean)
+  name.vb: Task(Of Boolean)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: Carrito.Core.Interfaces.IRolRepository.EliminarLogicoAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IRolRepository.EliminarLogicoAsync
+  href: Carrito.Core.Interfaces.IRolRepository.html#Carrito_Core_Interfaces_IRolRepository_EliminarLogicoAsync_System_Int32_
+  name: EliminarLogicoAsync
+  nameWithType: IRolRepository.EliminarLogicoAsync
+  fullName: Carrito.Core.Interfaces.IRolRepository.EliminarLogicoAsync

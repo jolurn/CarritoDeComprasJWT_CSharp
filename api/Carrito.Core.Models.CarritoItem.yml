@@ -1,0 +1,554 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Models.CarritoItem
+  commentId: T:Carrito.Core.Models.CarritoItem
+  id: CarritoItem
+  parent: Carrito.Core.Models
+  children:
+  - Carrito.Core.Models.CarritoItem.Cantidad
+  - Carrito.Core.Models.CarritoItem.Carrito
+  - Carrito.Core.Models.CarritoItem.CarritoId
+  - Carrito.Core.Models.CarritoItem.Id
+  - Carrito.Core.Models.CarritoItem.Producto
+  - Carrito.Core.Models.CarritoItem.ProductoId
+  langs:
+  - csharp
+  - vb
+  name: CarritoItem
+  nameWithType: CarritoItem
+  fullName: Carrito.Core.Models.CarritoItem
+  type: Class
+  source:
+    remote:
+      path: Carrito.Core/Models/CarritoItem.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: CarritoItem
+    path: Carrito.Core/Models/CarritoItem.cs
+    startLine: 5
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Models
+  summary: 'Representa una línea del carrito: un producto y la cantidad seleccionada.'
+  example: []
+  syntax:
+    content: public class CarritoItem
+    content.vb: Public Class CarritoItem
+  inheritance:
+  - System.Object
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Carrito.Core.Models.CarritoItem.Id
+  commentId: P:Carrito.Core.Models.CarritoItem.Id
+  id: Id
+  parent: Carrito.Core.Models.CarritoItem
+  langs:
+  - csharp
+  - vb
+  name: Id
+  nameWithType: CarritoItem.Id
+  fullName: Carrito.Core.Models.CarritoItem.Id
+  type: Property
+  source:
+    remote:
+      path: Carrito.Core/Models/CarritoItem.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: Id
+    path: Carrito.Core/Models/CarritoItem.cs
+    startLine: 10
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Models
+  summary: Identificador único de la línea del carrito.
+  example: []
+  syntax:
+    content: public int Id { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Id As Integer
+  overload: Carrito.Core.Models.CarritoItem.Id*
+- uid: Carrito.Core.Models.CarritoItem.CarritoId
+  commentId: P:Carrito.Core.Models.CarritoItem.CarritoId
+  id: CarritoId
+  parent: Carrito.Core.Models.CarritoItem
+  langs:
+  - csharp
+  - vb
+  name: CarritoId
+  nameWithType: CarritoItem.CarritoId
+  fullName: Carrito.Core.Models.CarritoItem.CarritoId
+  type: Property
+  source:
+    remote:
+      path: Carrito.Core/Models/CarritoItem.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: CarritoId
+    path: Carrito.Core/Models/CarritoItem.cs
+    startLine: 15
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Models
+  summary: Identificador del carrito al que pertenece esta línea.
+  example: []
+  syntax:
+    content: public int CarritoId { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property CarritoId As Integer
+  overload: Carrito.Core.Models.CarritoItem.CarritoId*
+- uid: Carrito.Core.Models.CarritoItem.ProductoId
+  commentId: P:Carrito.Core.Models.CarritoItem.ProductoId
+  id: ProductoId
+  parent: Carrito.Core.Models.CarritoItem
+  langs:
+  - csharp
+  - vb
+  name: ProductoId
+  nameWithType: CarritoItem.ProductoId
+  fullName: Carrito.Core.Models.CarritoItem.ProductoId
+  type: Property
+  source:
+    remote:
+      path: Carrito.Core/Models/CarritoItem.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ProductoId
+    path: Carrito.Core/Models/CarritoItem.cs
+    startLine: 20
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Models
+  summary: Identificador del producto seleccionado.
+  example: []
+  syntax:
+    content: public int ProductoId { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property ProductoId As Integer
+  overload: Carrito.Core.Models.CarritoItem.ProductoId*
+- uid: Carrito.Core.Models.CarritoItem.Cantidad
+  commentId: P:Carrito.Core.Models.CarritoItem.Cantidad
+  id: Cantidad
+  parent: Carrito.Core.Models.CarritoItem
+  langs:
+  - csharp
+  - vb
+  name: Cantidad
+  nameWithType: CarritoItem.Cantidad
+  fullName: Carrito.Core.Models.CarritoItem.Cantidad
+  type: Property
+  source:
+    remote:
+      path: Carrito.Core/Models/CarritoItem.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: Cantidad
+    path: Carrito.Core/Models/CarritoItem.cs
+    startLine: 25
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Models
+  summary: Número de unidades del producto que se desean comprar.
+  example: []
+  syntax:
+    content: public int Cantidad { get; set; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property Cantidad As Integer
+  overload: Carrito.Core.Models.CarritoItem.Cantidad*
+- uid: Carrito.Core.Models.CarritoItem.Carrito
+  commentId: P:Carrito.Core.Models.CarritoItem.Carrito
+  id: Carrito
+  parent: Carrito.Core.Models.CarritoItem
+  langs:
+  - csharp
+  - vb
+  name: Carrito
+  nameWithType: CarritoItem.Carrito
+  fullName: Carrito.Core.Models.CarritoItem.Carrito
+  type: Property
+  source:
+    remote:
+      path: Carrito.Core/Models/CarritoItem.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: Carrito
+    path: Carrito.Core/Models/CarritoItem.cs
+    startLine: 30
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Models
+  summary: Carrito al que pertenece esta línea.
+  example: []
+  syntax:
+    content: public Carrito Carrito { get; set; }
+    parameters: []
+    return:
+      type: Carrito.Core.Models.Carrito
+    content.vb: Public Property Carrito As Carrito
+  overload: Carrito.Core.Models.CarritoItem.Carrito*
+- uid: Carrito.Core.Models.CarritoItem.Producto
+  commentId: P:Carrito.Core.Models.CarritoItem.Producto
+  id: Producto
+  parent: Carrito.Core.Models.CarritoItem
+  langs:
+  - csharp
+  - vb
+  name: Producto
+  nameWithType: CarritoItem.Producto
+  fullName: Carrito.Core.Models.CarritoItem.Producto
+  type: Property
+  source:
+    remote:
+      path: Carrito.Core/Models/CarritoItem.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: Producto
+    path: Carrito.Core/Models/CarritoItem.cs
+    startLine: 35
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Models
+  summary: Producto asociado a esta línea del carrito.
+  example: []
+  syntax:
+    content: public Producto Producto { get; set; }
+    parameters: []
+    return:
+      type: Carrito.Core.Models.Producto
+    content.vb: Public Property Producto As Producto
+  overload: Carrito.Core.Models.CarritoItem.Producto*
+references:
+- uid: Carrito.Core.Models
+  commentId: N:Carrito.Core.Models
+  name: Carrito.Core.Models
+  nameWithType: Carrito.Core.Models
+  fullName: Carrito.Core.Models
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Models
+    name: Models
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Models
+    name: Models
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Carrito.Core.Models.CarritoItem.Id*
+  commentId: Overload:Carrito.Core.Models.CarritoItem.Id
+  href: Carrito.Core.Models.CarritoItem.html#Carrito_Core_Models_CarritoItem_Id
+  name: Id
+  nameWithType: CarritoItem.Id
+  fullName: Carrito.Core.Models.CarritoItem.Id
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Carrito.Core.Models.CarritoItem.CarritoId*
+  commentId: Overload:Carrito.Core.Models.CarritoItem.CarritoId
+  href: Carrito.Core.Models.CarritoItem.html#Carrito_Core_Models_CarritoItem_CarritoId
+  name: CarritoId
+  nameWithType: CarritoItem.CarritoId
+  fullName: Carrito.Core.Models.CarritoItem.CarritoId
+- uid: Carrito.Core.Models.CarritoItem.ProductoId*
+  commentId: Overload:Carrito.Core.Models.CarritoItem.ProductoId
+  href: Carrito.Core.Models.CarritoItem.html#Carrito_Core_Models_CarritoItem_ProductoId
+  name: ProductoId
+  nameWithType: CarritoItem.ProductoId
+  fullName: Carrito.Core.Models.CarritoItem.ProductoId
+- uid: Carrito.Core.Models.CarritoItem.Cantidad*
+  commentId: Overload:Carrito.Core.Models.CarritoItem.Cantidad
+  href: Carrito.Core.Models.CarritoItem.html#Carrito_Core_Models_CarritoItem_Cantidad
+  name: Cantidad
+  nameWithType: CarritoItem.Cantidad
+  fullName: Carrito.Core.Models.CarritoItem.Cantidad
+- uid: Carrito.Core.Models.CarritoItem.Carrito*
+  commentId: Overload:Carrito.Core.Models.CarritoItem.Carrito
+  href: Carrito.Core.Models.CarritoItem.html#Carrito_Core_Models_CarritoItem_Carrito
+  name: Carrito
+  nameWithType: CarritoItem.Carrito
+  fullName: Carrito.Core.Models.CarritoItem.Carrito
+- uid: Carrito.Core.Models.Carrito
+  commentId: T:Carrito.Core.Models.Carrito
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.Carrito.html
+  name: Carrito
+  nameWithType: Carrito
+  fullName: Carrito.Core.Models.Carrito
+- uid: Carrito.Core.Models.CarritoItem.Producto*
+  commentId: Overload:Carrito.Core.Models.CarritoItem.Producto
+  href: Carrito.Core.Models.CarritoItem.html#Carrito_Core_Models_CarritoItem_Producto
+  name: Producto
+  nameWithType: CarritoItem.Producto
+  fullName: Carrito.Core.Models.CarritoItem.Producto
+- uid: Carrito.Core.Models.Producto
+  commentId: T:Carrito.Core.Models.Producto
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.Producto.html
+  name: Producto
+  nameWithType: Producto
+  fullName: Carrito.Core.Models.Producto

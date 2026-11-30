@@ -1,0 +1,841 @@
+{
+  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
+  "source_base_path": "C:/Users/Lenovo/source/repos/CarritoDeComprasJWT",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "README.md",
+      "output": {
+        ".html": {
+          "relative_path": "README.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.IAuthService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.IAuthService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces.IAuthService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.ICarritoRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.ICarritoRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces.ICarritoRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.ICarritoService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.ICarritoService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces.ICarritoService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.ICategoriaRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.ICategoriaRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces.ICategoriaRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.IEstadisticasService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.IEstadisticasService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces.IEstadisticasService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.IFacturaService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.IFacturaService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces.IFacturaService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.IPasarelaPago.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.IPasarelaPago.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces.IPasarelaPago",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.IProductoRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.IProductoRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces.IProductoRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.IRolRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.IRolRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces.IRolRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Interfaces.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Interfaces.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Interfaces",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Models.Carrito.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Models.Carrito.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Models.Carrito",
+      "Summary": "<p sourcefile=\"api/Carrito.Core.Models.Carrito.yml\" sourcestartlinenumber=\"1\">Representa el carrito de compra perteneciente a un usuario.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Models.CarritoItem.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Models.CarritoItem.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Models.CarritoItem",
+      "Summary": "<p sourcefile=\"api/Carrito.Core.Models.CarritoItem.yml\" sourcestartlinenumber=\"1\">Representa una línea del carrito: un producto y la cantidad seleccionada.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Models.Categoria.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Models.Categoria.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Models.Categoria",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Models.Producto.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Models.Producto.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Models.Producto",
+      "Summary": "<p sourcefile=\"api/Carrito.Core.Models.Producto.yml\" sourcestartlinenumber=\"1\">Representa un producto disponible para la venta.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Models.Rol.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Models.Rol.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Models.Rol",
+      "Summary": "<p sourcefile=\"api/Carrito.Core.Models.Rol.yml\" sourcestartlinenumber=\"1\">Representa un rol que determina los permisos o el tipo de usuario dentro de la aplicación.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Models.Usuario.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Models.Usuario.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Models.Usuario",
+      "Summary": "<p sourcefile=\"api/Carrito.Core.Models.Usuario.yml\" sourcestartlinenumber=\"1\">Representa a un usuario registrado en la aplicación.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Core.Models.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Core.Models.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Core.Models",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Data.AppDbContext.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Data.AppDbContext.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Data.AppDbContext",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Data.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Data.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Data",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Migrations.AgregarCategoria.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Migrations.AgregarCategoria.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Migrations.AgregarCategoria",
+      "Summary": "<p sourcefile=\"api/Carrito.Infrastructure.Migrations.AgregarCategoria.yml\" sourcestartlinenumber=\"1\">A base class inherited by each EF Core migration.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Migrations.SoftDeleteRol.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Migrations.SoftDeleteRol.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Migrations.SoftDeleteRol",
+      "Summary": "<p sourcefile=\"api/Carrito.Infrastructure.Migrations.SoftDeleteRol.yml\" sourcestartlinenumber=\"1\">A base class inherited by each EF Core migration.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Migrations.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Migrations.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Migrations",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Repositories.CarritoRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Repositories.CarritoRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Repositories.CarritoRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Repositories.CategoriaRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Repositories.CategoriaRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Repositories.CategoriaRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Repositories.ProductoRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Repositories.ProductoRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Repositories.ProductoRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Repositories.RolRepository.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Repositories.RolRepository.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Repositories.RolRepository",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Repositories.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Repositories.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Repositories",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Services.AuthService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Services.AuthService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Services.AuthService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Services.CarritoService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Services.CarritoService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Services.CarritoService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Services.EstadisticasService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Services.EstadisticasService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Services.EstadisticasService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Services.FacturaService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Services.FacturaService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Services.FacturaService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Services.PagoTarjetaService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Services.PagoTarjetaService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Services.PagoTarjetaService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Services.PagoYapeService.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Services.PagoYapeService.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Services.PagoYapeService",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/Carrito.Infrastructure.Services.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/Carrito.Infrastructure.Services.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "Carrito.Infrastructure.Services",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.Controllers.AuthController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.Controllers.AuthController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.Controllers.AuthController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.Controllers.CarritoController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.Controllers.CarritoController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.Controllers.CarritoController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.Controllers.CategoriasController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.Controllers.CategoriasController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.Controllers.CategoriasController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.Controllers.ProductosController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.Controllers.ProductosController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.Controllers.ProductosController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.Controllers.RolesController.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.Controllers.RolesController.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.Controllers.RolesController",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.Controllers.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.Controllers.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.Controllers",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.ActualizarItemDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.ActualizarItemDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.ActualizarItemDTO",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.AgregarItemDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.AgregarItemDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.AgregarItemDTO",
+      "Summary": "<p sourcefile=\"api/CarritoDeComprasJWT.DTOs.AgregarItemDTO.yml\" sourcestartlinenumber=\"1\">Datos necesarios para añadir un producto al carrito de compra.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.CarritoVistaDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.CarritoVistaDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.CarritoVistaDTO",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.CategoriaCreateDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.CategoriaCreateDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.CategoriaCreateDTO",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.CategoriaReadDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.CategoriaReadDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.CategoriaReadDTO",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.LoginDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.LoginDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.LoginDTO",
+      "Summary": "<p sourcefile=\"api/CarritoDeComprasJWT.DTOs.LoginDTO.yml\" sourcestartlinenumber=\"1\">Credenciales que recibe la API para iniciar sesión.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.ProductoDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.ProductoDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.ProductoDTO",
+      "Summary": "<p sourcefile=\"api/CarritoDeComprasJWT.DTOs.ProductoDTO.yml\" sourcestartlinenumber=\"1\">Datos de un producto que la API puede recibir o devolver.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.RegistroDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.RegistroDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.RegistroDTO",
+      "Summary": "<p sourcefile=\"api/CarritoDeComprasJWT.DTOs.RegistroDTO.yml\" sourcestartlinenumber=\"1\">Datos necesarios para registrar un nuevo usuario.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.RolCreateDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.RolCreateDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.RolCreateDTO",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.RolReadDTO.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.RolReadDTO.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs.RolReadDTO",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.DTOs.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.DTOs.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.DTOs",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.Migrations.Inicial.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.Migrations.Inicial.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.Migrations.Inicial",
+      "Summary": "<p sourcefile=\"api/CarritoDeComprasJWT.Migrations.Inicial.yml\" sourcestartlinenumber=\"1\">A base class inherited by each EF Core migration.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/CarritoDeComprasJWT.Migrations.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/CarritoDeComprasJWT.Migrations.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "CarritoDeComprasJWT.Migrations",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}

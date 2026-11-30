@@ -1,0 +1,439 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Infrastructure.Services.EstadisticasService
+  commentId: T:Carrito.Infrastructure.Services.EstadisticasService
+  id: EstadisticasService
+  parent: Carrito.Infrastructure.Services
+  children:
+  - Carrito.Infrastructure.Services.EstadisticasService.RegistrarVisita
+  - Carrito.Infrastructure.Services.EstadisticasService.VisitasCatalogo
+  langs:
+  - csharp
+  - vb
+  name: EstadisticasService
+  nameWithType: EstadisticasService
+  fullName: Carrito.Infrastructure.Services.EstadisticasService
+  type: Class
+  source:
+    remote:
+      path: Carrito.Infrastructure/Services/EstadisticasService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: EstadisticasService
+    path: Carrito.Infrastructure/Services/EstadisticasService.cs
+    startLine: 7
+  assemblies:
+  - Carrito.Infrastructure
+  namespace: Carrito.Infrastructure.Services
+  syntax:
+    content: 'public class EstadisticasService : IEstadisticasService'
+    content.vb: Public Class EstadisticasService Implements IEstadisticasService
+  inheritance:
+  - System.Object
+  implements:
+  - Carrito.Core.Interfaces.IEstadisticasService
+  inheritedMembers:
+  - System.Object.Equals(System.Object)
+  - System.Object.Equals(System.Object,System.Object)
+  - System.Object.GetHashCode
+  - System.Object.GetType
+  - System.Object.MemberwiseClone
+  - System.Object.ReferenceEquals(System.Object,System.Object)
+  - System.Object.ToString
+- uid: Carrito.Infrastructure.Services.EstadisticasService.VisitasCatalogo
+  commentId: P:Carrito.Infrastructure.Services.EstadisticasService.VisitasCatalogo
+  id: VisitasCatalogo
+  parent: Carrito.Infrastructure.Services.EstadisticasService
+  langs:
+  - csharp
+  - vb
+  name: VisitasCatalogo
+  nameWithType: EstadisticasService.VisitasCatalogo
+  fullName: Carrito.Infrastructure.Services.EstadisticasService.VisitasCatalogo
+  type: Property
+  source:
+    remote:
+      path: Carrito.Infrastructure/Services/EstadisticasService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: VisitasCatalogo
+    path: Carrito.Infrastructure/Services/EstadisticasService.cs
+    startLine: 9
+  assemblies:
+  - Carrito.Infrastructure
+  namespace: Carrito.Infrastructure.Services
+  example: []
+  syntax:
+    content: public int VisitasCatalogo { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: Public Property VisitasCatalogo As Integer
+  overload: Carrito.Infrastructure.Services.EstadisticasService.VisitasCatalogo*
+  implements:
+  - Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+- uid: Carrito.Infrastructure.Services.EstadisticasService.RegistrarVisita
+  commentId: M:Carrito.Infrastructure.Services.EstadisticasService.RegistrarVisita
+  id: RegistrarVisita
+  parent: Carrito.Infrastructure.Services.EstadisticasService
+  langs:
+  - csharp
+  - vb
+  name: RegistrarVisita()
+  nameWithType: EstadisticasService.RegistrarVisita()
+  fullName: Carrito.Infrastructure.Services.EstadisticasService.RegistrarVisita()
+  type: Method
+  source:
+    remote:
+      path: Carrito.Infrastructure/Services/EstadisticasService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: RegistrarVisita
+    path: Carrito.Infrastructure/Services/EstadisticasService.cs
+    startLine: 10
+  assemblies:
+  - Carrito.Infrastructure
+  namespace: Carrito.Infrastructure.Services
+  example: []
+  syntax:
+    content: public void RegistrarVisita()
+    content.vb: Public Sub RegistrarVisita()
+  overload: Carrito.Infrastructure.Services.EstadisticasService.RegistrarVisita*
+  implements:
+  - Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita
+references:
+- uid: Carrito.Infrastructure.Services
+  commentId: N:Carrito.Infrastructure.Services
+  name: Carrito.Infrastructure.Services
+  nameWithType: Carrito.Infrastructure.Services
+  fullName: Carrito.Infrastructure.Services
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Infrastructure
+    name: Infrastructure
+  - name: .
+  - uid: Carrito.Infrastructure.Services
+    name: Services
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Infrastructure
+    name: Infrastructure
+  - name: .
+  - uid: Carrito.Infrastructure.Services
+    name: Services
+- uid: System.Object
+  commentId: T:System.Object
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object
+  name: object
+  nameWithType: object
+  fullName: object
+  nameWithType.vb: Object
+  fullName.vb: Object
+  name.vb: Object
+- uid: Carrito.Core.Interfaces.IEstadisticasService
+  commentId: T:Carrito.Core.Interfaces.IEstadisticasService
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.IEstadisticasService.html
+  name: IEstadisticasService
+  nameWithType: IEstadisticasService
+  fullName: Carrito.Core.Interfaces.IEstadisticasService
+- uid: System.Object.Equals(System.Object)
+  commentId: M:System.Object.Equals(System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  name: Equals(object)
+  nameWithType: object.Equals(object)
+  fullName: object.Equals(object)
+  nameWithType.vb: Object.Equals(Object)
+  fullName.vb: Object.Equals(Object)
+  name.vb: Equals(Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.Equals(System.Object,System.Object)
+  commentId: M:System.Object.Equals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  name: Equals(object, object)
+  nameWithType: object.Equals(object, object)
+  fullName: object.Equals(object, object)
+  nameWithType.vb: Object.Equals(Object, Object)
+  fullName.vb: Object.Equals(Object, Object)
+  name.vb: Equals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.Equals(System.Object,System.Object)
+    name: Equals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.GetHashCode
+  commentId: M:System.Object.GetHashCode
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  name: GetHashCode()
+  nameWithType: object.GetHashCode()
+  fullName: object.GetHashCode()
+  nameWithType.vb: Object.GetHashCode()
+  fullName.vb: Object.GetHashCode()
+  spec.csharp:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetHashCode
+    name: GetHashCode
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gethashcode
+  - name: (
+  - name: )
+- uid: System.Object.GetType
+  commentId: M:System.Object.GetType
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  name: GetType()
+  nameWithType: object.GetType()
+  fullName: object.GetType()
+  nameWithType.vb: Object.GetType()
+  fullName.vb: Object.GetType()
+  spec.csharp:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.GetType
+    name: GetType
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.gettype
+  - name: (
+  - name: )
+- uid: System.Object.MemberwiseClone
+  commentId: M:System.Object.MemberwiseClone
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  name: MemberwiseClone()
+  nameWithType: object.MemberwiseClone()
+  fullName: object.MemberwiseClone()
+  nameWithType.vb: Object.MemberwiseClone()
+  fullName.vb: Object.MemberwiseClone()
+  spec.csharp:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.MemberwiseClone
+    name: MemberwiseClone
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone
+  - name: (
+  - name: )
+- uid: System.Object.ReferenceEquals(System.Object,System.Object)
+  commentId: M:System.Object.ReferenceEquals(System.Object,System.Object)
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  name: ReferenceEquals(object, object)
+  nameWithType: object.ReferenceEquals(object, object)
+  fullName: object.ReferenceEquals(object, object)
+  nameWithType.vb: Object.ReferenceEquals(Object, Object)
+  fullName.vb: Object.ReferenceEquals(Object, Object)
+  name.vb: ReferenceEquals(Object, Object)
+  spec.csharp:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+  spec.vb:
+  - uid: System.Object.ReferenceEquals(System.Object,System.Object)
+    name: ReferenceEquals
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.referenceequals
+  - name: (
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: ','
+  - name: " "
+  - uid: System.Object
+    name: Object
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object
+  - name: )
+- uid: System.Object.ToString
+  commentId: M:System.Object.ToString
+  parent: System.Object
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  name: ToString()
+  nameWithType: object.ToString()
+  fullName: object.ToString()
+  nameWithType.vb: Object.ToString()
+  fullName.vb: Object.ToString()
+  spec.csharp:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: System.Object.ToString
+    name: ToString
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.object.tostring
+  - name: (
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+- uid: Carrito.Infrastructure.Services.EstadisticasService.VisitasCatalogo*
+  commentId: Overload:Carrito.Infrastructure.Services.EstadisticasService.VisitasCatalogo
+  href: Carrito.Infrastructure.Services.EstadisticasService.html#Carrito_Infrastructure_Services_EstadisticasService_VisitasCatalogo
+  name: VisitasCatalogo
+  nameWithType: EstadisticasService.VisitasCatalogo
+  fullName: Carrito.Infrastructure.Services.EstadisticasService.VisitasCatalogo
+- uid: Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+  commentId: P:Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+  parent: Carrito.Core.Interfaces.IEstadisticasService
+  name: VisitasCatalogo
+  nameWithType: IEstadisticasService.VisitasCatalogo
+  fullName: Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: Carrito.Infrastructure.Services.EstadisticasService.RegistrarVisita*
+  commentId: Overload:Carrito.Infrastructure.Services.EstadisticasService.RegistrarVisita
+  href: Carrito.Infrastructure.Services.EstadisticasService.html#Carrito_Infrastructure_Services_EstadisticasService_RegistrarVisita
+  name: RegistrarVisita
+  nameWithType: EstadisticasService.RegistrarVisita
+  fullName: Carrito.Infrastructure.Services.EstadisticasService.RegistrarVisita
+- uid: Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita
+  commentId: M:Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita
+  parent: Carrito.Core.Interfaces.IEstadisticasService
+  name: RegistrarVisita()
+  nameWithType: IEstadisticasService.RegistrarVisita()
+  fullName: Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita()
+  spec.csharp:
+  - uid: Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita
+    name: RegistrarVisita
+  - name: (
+  - name: )
+  spec.vb:
+  - uid: Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita
+    name: RegistrarVisita
+  - name: (
+  - name: )

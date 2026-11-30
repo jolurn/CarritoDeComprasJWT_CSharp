@@ -1,0 +1,109 @@
+### YamlMime:ManagedReference
+items:
+- uid: CarritoDeComprasJWT.DTOs
+  commentId: N:CarritoDeComprasJWT.DTOs
+  id: CarritoDeComprasJWT.DTOs
+  children:
+  - CarritoDeComprasJWT.DTOs.ActualizarItemDTO
+  - CarritoDeComprasJWT.DTOs.AgregarItemDTO
+  - CarritoDeComprasJWT.DTOs.CarritoVistaDTO
+  - CarritoDeComprasJWT.DTOs.CategoriaCreateDTO
+  - CarritoDeComprasJWT.DTOs.CategoriaReadDTO
+  - CarritoDeComprasJWT.DTOs.LoginDTO
+  - CarritoDeComprasJWT.DTOs.ProductoDTO
+  - CarritoDeComprasJWT.DTOs.RegistroDTO
+  - CarritoDeComprasJWT.DTOs.RolCreateDTO
+  - CarritoDeComprasJWT.DTOs.RolReadDTO
+  langs:
+  - csharp
+  - vb
+  name: CarritoDeComprasJWT.DTOs
+  nameWithType: CarritoDeComprasJWT.DTOs
+  fullName: CarritoDeComprasJWT.DTOs
+  type: Namespace
+  assemblies:
+  - CarritoDeComprasJWT
+references:
+- uid: CarritoDeComprasJWT.DTOs.ActualizarItemDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.ActualizarItemDTO
+  parent: CarritoDeComprasJWT.DTOs
+  href: CarritoDeComprasJWT.DTOs.ActualizarItemDTO.html
+  name: ActualizarItemDTO
+  nameWithType: ActualizarItemDTO
+  fullName: CarritoDeComprasJWT.DTOs.ActualizarItemDTO
+- uid: CarritoDeComprasJWT.DTOs.AgregarItemDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.AgregarItemDTO
+  parent: CarritoDeComprasJWT.DTOs
+  href: CarritoDeComprasJWT.DTOs.AgregarItemDTO.html
+  name: AgregarItemDTO
+  nameWithType: AgregarItemDTO
+  fullName: CarritoDeComprasJWT.DTOs.AgregarItemDTO
+- uid: CarritoDeComprasJWT.DTOs.CarritoVistaDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.CarritoVistaDTO
+  href: CarritoDeComprasJWT.DTOs.CarritoVistaDTO.html
+  name: CarritoVistaDTO
+  nameWithType: CarritoVistaDTO
+  fullName: CarritoDeComprasJWT.DTOs.CarritoVistaDTO
+- uid: CarritoDeComprasJWT.DTOs.CategoriaCreateDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.CategoriaCreateDTO
+  parent: CarritoDeComprasJWT.DTOs
+  href: CarritoDeComprasJWT.DTOs.CategoriaCreateDTO.html
+  name: CategoriaCreateDTO
+  nameWithType: CategoriaCreateDTO
+  fullName: CarritoDeComprasJWT.DTOs.CategoriaCreateDTO
+- uid: CarritoDeComprasJWT.DTOs.CategoriaReadDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.CategoriaReadDTO
+  href: CarritoDeComprasJWT.DTOs.CategoriaReadDTO.html
+  name: CategoriaReadDTO
+  nameWithType: CategoriaReadDTO
+  fullName: CarritoDeComprasJWT.DTOs.CategoriaReadDTO
+- uid: CarritoDeComprasJWT.DTOs.LoginDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.LoginDTO
+  parent: CarritoDeComprasJWT.DTOs
+  href: CarritoDeComprasJWT.DTOs.LoginDTO.html
+  name: LoginDTO
+  nameWithType: LoginDTO
+  fullName: CarritoDeComprasJWT.DTOs.LoginDTO
+- uid: CarritoDeComprasJWT.DTOs.ProductoDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.ProductoDTO
+  href: CarritoDeComprasJWT.DTOs.ProductoDTO.html
+  name: ProductoDTO
+  nameWithType: ProductoDTO
+  fullName: CarritoDeComprasJWT.DTOs.ProductoDTO
+- uid: CarritoDeComprasJWT.DTOs.RegistroDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.RegistroDTO
+  parent: CarritoDeComprasJWT.DTOs
+  href: CarritoDeComprasJWT.DTOs.RegistroDTO.html
+  name: RegistroDTO
+  nameWithType: RegistroDTO
+  fullName: CarritoDeComprasJWT.DTOs.RegistroDTO
+- uid: CarritoDeComprasJWT.DTOs.RolCreateDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.RolCreateDTO
+  parent: CarritoDeComprasJWT.DTOs
+  href: CarritoDeComprasJWT.DTOs.RolCreateDTO.html
+  name: RolCreateDTO
+  nameWithType: RolCreateDTO
+  fullName: CarritoDeComprasJWT.DTOs.RolCreateDTO
+- uid: CarritoDeComprasJWT.DTOs.RolReadDTO
+  commentId: T:CarritoDeComprasJWT.DTOs.RolReadDTO
+  href: CarritoDeComprasJWT.DTOs.RolReadDTO.html
+  name: RolReadDTO
+  nameWithType: RolReadDTO
+  fullName: CarritoDeComprasJWT.DTOs.RolReadDTO
+- uid: CarritoDeComprasJWT.DTOs
+  commentId: N:CarritoDeComprasJWT.DTOs
+  name: CarritoDeComprasJWT.DTOs
+  nameWithType: CarritoDeComprasJWT.DTOs
+  fullName: CarritoDeComprasJWT.DTOs
+  spec.csharp:
+  - uid: CarritoDeComprasJWT
+    name: CarritoDeComprasJWT
+  - name: .
+  - uid: CarritoDeComprasJWT.DTOs
+    name: DTOs
+  spec.vb:
+  - uid: CarritoDeComprasJWT
+    name: CarritoDeComprasJWT
+  - name: .
+  - uid: CarritoDeComprasJWT.DTOs
+    name: DTOs

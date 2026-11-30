@@ -1,0 +1,141 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Interfaces.IEstadisticasService
+  commentId: T:Carrito.Core.Interfaces.IEstadisticasService
+  id: IEstadisticasService
+  parent: Carrito.Core.Interfaces
+  children:
+  - Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita
+  - Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+  langs:
+  - csharp
+  - vb
+  name: IEstadisticasService
+  nameWithType: IEstadisticasService
+  fullName: Carrito.Core.Interfaces.IEstadisticasService
+  type: Interface
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IEstadisticasService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: IEstadisticasService
+    path: Carrito.Core/Interfaces/IEstadisticasService.cs
+    startLine: 6
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: public interface IEstadisticasService
+    content.vb: Public Interface IEstadisticasService
+  derivedClasses:
+  - Carrito.Infrastructure.Services.EstadisticasService
+- uid: Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+  commentId: P:Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+  id: VisitasCatalogo
+  parent: Carrito.Core.Interfaces.IEstadisticasService
+  langs:
+  - csharp
+  - vb
+  name: VisitasCatalogo
+  nameWithType: IEstadisticasService.VisitasCatalogo
+  fullName: Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+  type: Property
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IEstadisticasService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: VisitasCatalogo
+    path: Carrito.Core/Interfaces/IEstadisticasService.cs
+    startLine: 8
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: int VisitasCatalogo { get; }
+    parameters: []
+    return:
+      type: System.Int32
+    content.vb: ReadOnly Property VisitasCatalogo As Integer
+  overload: Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo*
+- uid: Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita
+  commentId: M:Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita
+  id: RegistrarVisita
+  parent: Carrito.Core.Interfaces.IEstadisticasService
+  langs:
+  - csharp
+  - vb
+  name: RegistrarVisita()
+  nameWithType: IEstadisticasService.RegistrarVisita()
+  fullName: Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita()
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IEstadisticasService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: RegistrarVisita
+    path: Carrito.Core/Interfaces/IEstadisticasService.cs
+    startLine: 9
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: void RegistrarVisita()
+    content.vb: Sub RegistrarVisita()
+  overload: Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita*
+references:
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+- uid: Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo*
+  commentId: Overload:Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+  href: Carrito.Core.Interfaces.IEstadisticasService.html#Carrito_Core_Interfaces_IEstadisticasService_VisitasCatalogo
+  name: VisitasCatalogo
+  nameWithType: IEstadisticasService.VisitasCatalogo
+  fullName: Carrito.Core.Interfaces.IEstadisticasService.VisitasCatalogo
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita*
+  commentId: Overload:Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita
+  href: Carrito.Core.Interfaces.IEstadisticasService.html#Carrito_Core_Interfaces_IEstadisticasService_RegistrarVisita
+  name: RegistrarVisita
+  nameWithType: IEstadisticasService.RegistrarVisita
+  fullName: Carrito.Core.Interfaces.IEstadisticasService.RegistrarVisita

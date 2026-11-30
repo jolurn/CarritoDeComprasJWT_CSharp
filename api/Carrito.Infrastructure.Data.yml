@@ -1,0 +1,47 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Infrastructure.Data
+  commentId: N:Carrito.Infrastructure.Data
+  id: Carrito.Infrastructure.Data
+  children:
+  - Carrito.Infrastructure.Data.AppDbContext
+  langs:
+  - csharp
+  - vb
+  name: Carrito.Infrastructure.Data
+  nameWithType: Carrito.Infrastructure.Data
+  fullName: Carrito.Infrastructure.Data
+  type: Namespace
+  assemblies:
+  - Carrito.Infrastructure
+references:
+- uid: Carrito.Infrastructure.Data.AppDbContext
+  commentId: T:Carrito.Infrastructure.Data.AppDbContext
+  parent: Carrito.Infrastructure.Data
+  href: Carrito.Infrastructure.Data.AppDbContext.html
+  name: AppDbContext
+  nameWithType: AppDbContext
+  fullName: Carrito.Infrastructure.Data.AppDbContext
+- uid: Carrito.Infrastructure.Data
+  commentId: N:Carrito.Infrastructure.Data
+  name: Carrito.Infrastructure.Data
+  nameWithType: Carrito.Infrastructure.Data
+  fullName: Carrito.Infrastructure.Data
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Infrastructure
+    name: Infrastructure
+  - name: .
+  - uid: Carrito.Infrastructure.Data
+    name: Data
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Infrastructure
+    name: Infrastructure
+  - name: .
+  - uid: Carrito.Infrastructure.Data
+    name: Data

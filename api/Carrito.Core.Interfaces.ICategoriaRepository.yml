@@ -1,0 +1,475 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Interfaces.ICategoriaRepository
+  commentId: T:Carrito.Core.Interfaces.ICategoriaRepository
+  id: ICategoriaRepository
+  parent: Carrito.Core.Interfaces
+  children:
+  - Carrito.Core.Interfaces.ICategoriaRepository.ActualizarAsync(Carrito.Core.Models.Categoria)
+  - Carrito.Core.Interfaces.ICategoriaRepository.CrearAsync(Carrito.Core.Models.Categoria)
+  - Carrito.Core.Interfaces.ICategoriaRepository.EliminarLogicoAsync(System.Int32)
+  - Carrito.Core.Interfaces.ICategoriaRepository.ObtenerPorIdAsync(System.Int32)
+  - Carrito.Core.Interfaces.ICategoriaRepository.ObtenerTodasAsync
+  langs:
+  - csharp
+  - vb
+  name: ICategoriaRepository
+  nameWithType: ICategoriaRepository
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository
+  type: Interface
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ICategoriaRepository
+    path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+    startLine: 7
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: public interface ICategoriaRepository
+    content.vb: Public Interface ICategoriaRepository
+  derivedClasses:
+  - Carrito.Infrastructure.Repositories.CategoriaRepository
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerTodasAsync
+  commentId: M:Carrito.Core.Interfaces.ICategoriaRepository.ObtenerTodasAsync
+  id: ObtenerTodasAsync
+  parent: Carrito.Core.Interfaces.ICategoriaRepository
+  langs:
+  - csharp
+  - vb
+  name: ObtenerTodasAsync()
+  nameWithType: ICategoriaRepository.ObtenerTodasAsync()
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerTodasAsync()
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ObtenerTodasAsync
+    path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+    startLine: 9
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<IEnumerable<Categoria>> ObtenerTodasAsync()
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{Carrito.Core.Models.Categoria}}
+    content.vb: Function ObtenerTodasAsync() As Task(Of IEnumerable(Of Categoria))
+  overload: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerTodasAsync*
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerPorIdAsync(System.Int32)
+  commentId: M:Carrito.Core.Interfaces.ICategoriaRepository.ObtenerPorIdAsync(System.Int32)
+  id: ObtenerPorIdAsync(System.Int32)
+  parent: Carrito.Core.Interfaces.ICategoriaRepository
+  langs:
+  - csharp
+  - vb
+  name: ObtenerPorIdAsync(int)
+  nameWithType: ICategoriaRepository.ObtenerPorIdAsync(int)
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerPorIdAsync(int)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ObtenerPorIdAsync
+    path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+    startLine: 10
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<Categoria?> ObtenerPorIdAsync(int id)
+    parameters:
+    - id: id
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{Carrito.Core.Models.Categoria}
+    content.vb: Function ObtenerPorIdAsync(id As Integer) As Task(Of Categoria)
+  overload: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerPorIdAsync*
+  nameWithType.vb: ICategoriaRepository.ObtenerPorIdAsync(Integer)
+  fullName.vb: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerPorIdAsync(Integer)
+  name.vb: ObtenerPorIdAsync(Integer)
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.CrearAsync(Carrito.Core.Models.Categoria)
+  commentId: M:Carrito.Core.Interfaces.ICategoriaRepository.CrearAsync(Carrito.Core.Models.Categoria)
+  id: CrearAsync(Carrito.Core.Models.Categoria)
+  parent: Carrito.Core.Interfaces.ICategoriaRepository
+  langs:
+  - csharp
+  - vb
+  name: CrearAsync(Categoria)
+  nameWithType: ICategoriaRepository.CrearAsync(Categoria)
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.CrearAsync(Carrito.Core.Models.Categoria)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: CrearAsync
+    path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+    startLine: 11
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<Categoria> CrearAsync(Categoria categoria)
+    parameters:
+    - id: categoria
+      type: Carrito.Core.Models.Categoria
+    return:
+      type: System.Threading.Tasks.Task{Carrito.Core.Models.Categoria}
+    content.vb: Function CrearAsync(categoria As Categoria) As Task(Of Categoria)
+  overload: Carrito.Core.Interfaces.ICategoriaRepository.CrearAsync*
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.ActualizarAsync(Carrito.Core.Models.Categoria)
+  commentId: M:Carrito.Core.Interfaces.ICategoriaRepository.ActualizarAsync(Carrito.Core.Models.Categoria)
+  id: ActualizarAsync(Carrito.Core.Models.Categoria)
+  parent: Carrito.Core.Interfaces.ICategoriaRepository
+  langs:
+  - csharp
+  - vb
+  name: ActualizarAsync(Categoria)
+  nameWithType: ICategoriaRepository.ActualizarAsync(Categoria)
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.ActualizarAsync(Carrito.Core.Models.Categoria)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ActualizarAsync
+    path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+    startLine: 12
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<bool> ActualizarAsync(Categoria categoria)
+    parameters:
+    - id: categoria
+      type: Carrito.Core.Models.Categoria
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Function ActualizarAsync(categoria As Categoria) As Task(Of Boolean)
+  overload: Carrito.Core.Interfaces.ICategoriaRepository.ActualizarAsync*
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.EliminarLogicoAsync(System.Int32)
+  commentId: M:Carrito.Core.Interfaces.ICategoriaRepository.EliminarLogicoAsync(System.Int32)
+  id: EliminarLogicoAsync(System.Int32)
+  parent: Carrito.Core.Interfaces.ICategoriaRepository
+  langs:
+  - csharp
+  - vb
+  name: EliminarLogicoAsync(int)
+  nameWithType: ICategoriaRepository.EliminarLogicoAsync(int)
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.EliminarLogicoAsync(int)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: EliminarLogicoAsync
+    path: Carrito.Core/Interfaces/ICategoriaRepository.cs
+    startLine: 13
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<bool> EliminarLogicoAsync(int id)
+    parameters:
+    - id: id
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Function EliminarLogicoAsync(id As Integer) As Task(Of Boolean)
+  overload: Carrito.Core.Interfaces.ICategoriaRepository.EliminarLogicoAsync*
+  nameWithType.vb: ICategoriaRepository.EliminarLogicoAsync(Integer)
+  fullName.vb: Carrito.Core.Interfaces.ICategoriaRepository.EliminarLogicoAsync(Integer)
+  name.vb: EliminarLogicoAsync(Integer)
+references:
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerTodasAsync*
+  commentId: Overload:Carrito.Core.Interfaces.ICategoriaRepository.ObtenerTodasAsync
+  href: Carrito.Core.Interfaces.ICategoriaRepository.html#Carrito_Core_Interfaces_ICategoriaRepository_ObtenerTodasAsync
+  name: ObtenerTodasAsync
+  nameWithType: ICategoriaRepository.ObtenerTodasAsync
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerTodasAsync
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{Carrito.Core.Models.Categoria}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{Carrito.Core.Models.Categoria}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<IEnumerable<Categoria>>
+  nameWithType: Task<IEnumerable<Categoria>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.IEnumerable<Carrito.Core.Models.Categoria>>
+  nameWithType.vb: Task(Of IEnumerable(Of Categoria))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.IEnumerable(Of Carrito.Core.Models.Categoria))
+  name.vb: Task(Of IEnumerable(Of Categoria))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: Carrito.Core.Models.Categoria
+    name: Categoria
+    href: Carrito.Core.Models.Categoria.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Carrito.Core.Models.Categoria
+    name: Categoria
+    href: Carrito.Core.Models.Categoria.html
+  - name: )
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerPorIdAsync*
+  commentId: Overload:Carrito.Core.Interfaces.ICategoriaRepository.ObtenerPorIdAsync
+  href: Carrito.Core.Interfaces.ICategoriaRepository.html#Carrito_Core_Interfaces_ICategoriaRepository_ObtenerPorIdAsync_System_Int32_
+  name: ObtenerPorIdAsync
+  nameWithType: ICategoriaRepository.ObtenerPorIdAsync
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.ObtenerPorIdAsync
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Threading.Tasks.Task{Carrito.Core.Models.Categoria}
+  commentId: T:System.Threading.Tasks.Task{Carrito.Core.Models.Categoria}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<Categoria>
+  nameWithType: Task<Categoria>
+  fullName: System.Threading.Tasks.Task<Carrito.Core.Models.Categoria>
+  nameWithType.vb: Task(Of Categoria)
+  fullName.vb: System.Threading.Tasks.Task(Of Carrito.Core.Models.Categoria)
+  name.vb: Task(Of Categoria)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: Carrito.Core.Models.Categoria
+    name: Categoria
+    href: Carrito.Core.Models.Categoria.html
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Carrito.Core.Models.Categoria
+    name: Categoria
+    href: Carrito.Core.Models.Categoria.html
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.CrearAsync*
+  commentId: Overload:Carrito.Core.Interfaces.ICategoriaRepository.CrearAsync
+  href: Carrito.Core.Interfaces.ICategoriaRepository.html#Carrito_Core_Interfaces_ICategoriaRepository_CrearAsync_Carrito_Core_Models_Categoria_
+  name: CrearAsync
+  nameWithType: ICategoriaRepository.CrearAsync
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.CrearAsync
+- uid: Carrito.Core.Models.Categoria
+  commentId: T:Carrito.Core.Models.Categoria
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.Categoria.html
+  name: Categoria
+  nameWithType: Categoria
+  fullName: Carrito.Core.Models.Categoria
+- uid: Carrito.Core.Models
+  commentId: N:Carrito.Core.Models
+  name: Carrito.Core.Models
+  nameWithType: Carrito.Core.Models
+  fullName: Carrito.Core.Models
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Models
+    name: Models
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Models
+    name: Models
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.ActualizarAsync*
+  commentId: Overload:Carrito.Core.Interfaces.ICategoriaRepository.ActualizarAsync
+  href: Carrito.Core.Interfaces.ICategoriaRepository.html#Carrito_Core_Interfaces_ICategoriaRepository_ActualizarAsync_Carrito_Core_Models_Categoria_
+  name: ActualizarAsync
+  nameWithType: ICategoriaRepository.ActualizarAsync
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.ActualizarAsync
+- uid: System.Threading.Tasks.Task{System.Boolean}
+  commentId: T:System.Threading.Tasks.Task{System.Boolean}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<bool>
+  nameWithType: Task<bool>
+  fullName: System.Threading.Tasks.Task<bool>
+  nameWithType.vb: Task(Of Boolean)
+  fullName.vb: System.Threading.Tasks.Task(Of Boolean)
+  name.vb: Task(Of Boolean)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: Carrito.Core.Interfaces.ICategoriaRepository.EliminarLogicoAsync*
+  commentId: Overload:Carrito.Core.Interfaces.ICategoriaRepository.EliminarLogicoAsync
+  href: Carrito.Core.Interfaces.ICategoriaRepository.html#Carrito_Core_Interfaces_ICategoriaRepository_EliminarLogicoAsync_System_Int32_
+  name: EliminarLogicoAsync
+  nameWithType: ICategoriaRepository.EliminarLogicoAsync
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository.EliminarLogicoAsync

@@ -1,0 +1,214 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Interfaces.IPasarelaPago
+  commentId: T:Carrito.Core.Interfaces.IPasarelaPago
+  id: IPasarelaPago
+  parent: Carrito.Core.Interfaces
+  children:
+  - Carrito.Core.Interfaces.IPasarelaPago.ProcesarCobroAsync(System.Decimal)
+  langs:
+  - csharp
+  - vb
+  name: IPasarelaPago
+  nameWithType: IPasarelaPago
+  fullName: Carrito.Core.Interfaces.IPasarelaPago
+  type: Interface
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IPasarelaPago.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: IPasarelaPago
+    path: Carrito.Core/Interfaces/IPasarelaPago.cs
+    startLine: 7
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: public interface IPasarelaPago
+    content.vb: Public Interface IPasarelaPago
+  derivedClasses:
+  - Carrito.Infrastructure.Services.PagoTarjetaService
+  - Carrito.Infrastructure.Services.PagoYapeService
+- uid: Carrito.Core.Interfaces.IPasarelaPago.ProcesarCobroAsync(System.Decimal)
+  commentId: M:Carrito.Core.Interfaces.IPasarelaPago.ProcesarCobroAsync(System.Decimal)
+  id: ProcesarCobroAsync(System.Decimal)
+  parent: Carrito.Core.Interfaces.IPasarelaPago
+  langs:
+  - csharp
+  - vb
+  name: ProcesarCobroAsync(decimal)
+  nameWithType: IPasarelaPago.ProcesarCobroAsync(decimal)
+  fullName: Carrito.Core.Interfaces.IPasarelaPago.ProcesarCobroAsync(decimal)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IPasarelaPago.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ProcesarCobroAsync
+    path: Carrito.Core/Interfaces/IPasarelaPago.cs
+    startLine: 9
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<string> ProcesarCobroAsync(decimal monto)
+    parameters:
+    - id: monto
+      type: System.Decimal
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Function ProcesarCobroAsync(monto As Decimal) As Task(Of String)
+  overload: Carrito.Core.Interfaces.IPasarelaPago.ProcesarCobroAsync*
+  nameWithType.vb: IPasarelaPago.ProcesarCobroAsync(Decimal)
+  fullName.vb: Carrito.Core.Interfaces.IPasarelaPago.ProcesarCobroAsync(Decimal)
+  name.vb: ProcesarCobroAsync(Decimal)
+references:
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+- uid: Carrito.Core.Interfaces.IPasarelaPago.ProcesarCobroAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IPasarelaPago.ProcesarCobroAsync
+  href: Carrito.Core.Interfaces.IPasarelaPago.html#Carrito_Core_Interfaces_IPasarelaPago_ProcesarCobroAsync_System_Decimal_
+  name: ProcesarCobroAsync
+  nameWithType: IPasarelaPago.ProcesarCobroAsync
+  fullName: Carrito.Core.Interfaces.IPasarelaPago.ProcesarCobroAsync
+- uid: System.Decimal
+  commentId: T:System.Decimal
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.decimal
+  name: decimal
+  nameWithType: decimal
+  fullName: decimal
+  nameWithType.vb: Decimal
+  fullName.vb: Decimal
+  name.vb: Decimal
+- uid: System.Threading.Tasks.Task{System.String}
+  commentId: T:System.Threading.Tasks.Task{System.String}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<string>
+  nameWithType: Task<string>
+  fullName: System.Threading.Tasks.Task<string>
+  nameWithType.vb: Task(Of String)
+  fullName.vb: System.Threading.Tasks.Task(Of String)
+  name.vb: Task(Of String)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks

@@ -1,0 +1,44 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Infrastructure.Repositories
+  commentId: N:Carrito.Infrastructure.Repositories
+  id: Carrito.Infrastructure.Repositories
+  children:
+  - Carrito.Infrastructure.Repositories.CarritoRepository
+  - Carrito.Infrastructure.Repositories.CategoriaRepository
+  - Carrito.Infrastructure.Repositories.ProductoRepository
+  - Carrito.Infrastructure.Repositories.RolRepository
+  langs:
+  - csharp
+  - vb
+  name: Carrito.Infrastructure.Repositories
+  nameWithType: Carrito.Infrastructure.Repositories
+  fullName: Carrito.Infrastructure.Repositories
+  type: Namespace
+  assemblies:
+  - Carrito.Infrastructure
+references:
+- uid: Carrito.Infrastructure.Repositories.CarritoRepository
+  commentId: T:Carrito.Infrastructure.Repositories.CarritoRepository
+  href: Carrito.Infrastructure.Repositories.CarritoRepository.html
+  name: CarritoRepository
+  nameWithType: CarritoRepository
+  fullName: Carrito.Infrastructure.Repositories.CarritoRepository
+- uid: Carrito.Infrastructure.Repositories.CategoriaRepository
+  commentId: T:Carrito.Infrastructure.Repositories.CategoriaRepository
+  href: Carrito.Infrastructure.Repositories.CategoriaRepository.html
+  name: CategoriaRepository
+  nameWithType: CategoriaRepository
+  fullName: Carrito.Infrastructure.Repositories.CategoriaRepository
+- uid: Carrito.Infrastructure.Repositories.ProductoRepository
+  commentId: T:Carrito.Infrastructure.Repositories.ProductoRepository
+  href: Carrito.Infrastructure.Repositories.ProductoRepository.html
+  name: ProductoRepository
+  nameWithType: ProductoRepository
+  fullName: Carrito.Infrastructure.Repositories.ProductoRepository
+- uid: Carrito.Infrastructure.Repositories.RolRepository
+  commentId: T:Carrito.Infrastructure.Repositories.RolRepository
+  href: Carrito.Infrastructure.Repositories.RolRepository.html
+  name: RolRepository
+  nameWithType: RolRepository
+  fullName: Carrito.Infrastructure.Repositories.RolRepository

@@ -1,0 +1,111 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  id: Carrito.Core.Interfaces
+  children:
+  - Carrito.Core.Interfaces.IAuthService
+  - Carrito.Core.Interfaces.ICarritoRepository
+  - Carrito.Core.Interfaces.ICarritoService
+  - Carrito.Core.Interfaces.ICategoriaRepository
+  - Carrito.Core.Interfaces.IEstadisticasService
+  - Carrito.Core.Interfaces.IFacturaService
+  - Carrito.Core.Interfaces.IPasarelaPago
+  - Carrito.Core.Interfaces.IProductoRepository
+  - Carrito.Core.Interfaces.IRolRepository
+  langs:
+  - csharp
+  - vb
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  type: Namespace
+  assemblies:
+  - Carrito.Core
+references:
+- uid: Carrito.Core.Interfaces.IAuthService
+  commentId: T:Carrito.Core.Interfaces.IAuthService
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.IAuthService.html
+  name: IAuthService
+  nameWithType: IAuthService
+  fullName: Carrito.Core.Interfaces.IAuthService
+- uid: Carrito.Core.Interfaces.ICarritoRepository
+  commentId: T:Carrito.Core.Interfaces.ICarritoRepository
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.ICarritoRepository.html
+  name: ICarritoRepository
+  nameWithType: ICarritoRepository
+  fullName: Carrito.Core.Interfaces.ICarritoRepository
+- uid: Carrito.Core.Interfaces.ICarritoService
+  commentId: T:Carrito.Core.Interfaces.ICarritoService
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.ICarritoService.html
+  name: ICarritoService
+  nameWithType: ICarritoService
+  fullName: Carrito.Core.Interfaces.ICarritoService
+- uid: Carrito.Core.Interfaces.ICategoriaRepository
+  commentId: T:Carrito.Core.Interfaces.ICategoriaRepository
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.ICategoriaRepository.html
+  name: ICategoriaRepository
+  nameWithType: ICategoriaRepository
+  fullName: Carrito.Core.Interfaces.ICategoriaRepository
+- uid: Carrito.Core.Interfaces.IEstadisticasService
+  commentId: T:Carrito.Core.Interfaces.IEstadisticasService
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.IEstadisticasService.html
+  name: IEstadisticasService
+  nameWithType: IEstadisticasService
+  fullName: Carrito.Core.Interfaces.IEstadisticasService
+- uid: Carrito.Core.Interfaces.IFacturaService
+  commentId: T:Carrito.Core.Interfaces.IFacturaService
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.IFacturaService.html
+  name: IFacturaService
+  nameWithType: IFacturaService
+  fullName: Carrito.Core.Interfaces.IFacturaService
+- uid: Carrito.Core.Interfaces.IPasarelaPago
+  commentId: T:Carrito.Core.Interfaces.IPasarelaPago
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.IPasarelaPago.html
+  name: IPasarelaPago
+  nameWithType: IPasarelaPago
+  fullName: Carrito.Core.Interfaces.IPasarelaPago
+- uid: Carrito.Core.Interfaces.IProductoRepository
+  commentId: T:Carrito.Core.Interfaces.IProductoRepository
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.IProductoRepository.html
+  name: IProductoRepository
+  nameWithType: IProductoRepository
+  fullName: Carrito.Core.Interfaces.IProductoRepository
+- uid: Carrito.Core.Interfaces.IRolRepository
+  commentId: T:Carrito.Core.Interfaces.IRolRepository
+  parent: Carrito.Core.Interfaces
+  href: Carrito.Core.Interfaces.IRolRepository.html
+  name: IRolRepository
+  nameWithType: IRolRepository
+  fullName: Carrito.Core.Interfaces.IRolRepository
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces

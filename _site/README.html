@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>CarritoDeComprasJWT: API de Carrito de Compras Seguro | Documentaci&#243;n App </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="CarritoDeComprasJWT: API de Carrito de Compras Seguro | Documentaci&#243;n App ">
+      
+      
+      <link rel="icon" href="favicon.ico">
+      <link rel="stylesheet" href="public/docfx.min.css">
+      <link rel="stylesheet" href="public/main.css">
+      <meta name="docfx:navrel" content="toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      <meta name="docfx:rel" content="">
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/dabc312GitHub/CarritoDeComprasJWT/blob/master/README.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="index.html">
+            <img id="logo" class="svg" src="logo.svg" alt="Jorge App">
+            Jorge App
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+              <form class="search" role="search" id="search">
+                <i class="bi bi-search"></i>
+                <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+              </form>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="carritodecomprasjwt-api-de-carrito-de-compras-seguro">CarritoDeComprasJWT: API de Carrito de Compras Seguro</h1>
+
+<p>Este repositorio contiene la implementacion final del modulo de backend del Bootcamp de C#. El proyecto es una Web API construida en ASP.NET Core que gestiona un sistema de carrito de compras, implementando seguridad avanzada y una arquitectura orientada al alto rendimiento.</p>
+<h2 id="1-arquitectura-y-decisiones-de-diseno">1. Arquitectura y Decisiones de Diseno</h2>
+<p>Antes de ejecutar el codigo, es crucial entender por que el software se estructuro de esta manera. Las decisiones tomadas reflejan las mejores practicas utilizadas en entornos empresariales reales.</p>
+<h3 id="a-cqrs-ligero-segregacion-de-responsabilidades">A. CQRS Ligero (Segregacion de Responsabilidades)</h3>
+<p>En lugar de depender exclusivamente de Entity Framework Core para todo, hemos dividido las operaciones en dos vias:</p>
+<ul>
+<li><p>Escrituras (EF Core): Operaciones como POST, PUT y DELETE utilizan Entity Framework Core. EF Core nos proporciona seguimiento de cambios (Tracking), validacion de integridad referencial y transacciones seguras (ACID). Es ideal para asegurar que los datos del carrito no se corrompan.</p>
+</li>
+<li><p>Lecturas (Dapper): Operaciones como GET utilizan Dapper. Para mostrar reportes o listar el carrito, no necesitamos el peso del seguimiento de memoria de EF Core. Dapper abre una conexion directa a SQL Server, ejecuta consultas crudas (INNER JOIN) y mapea los resultados a gran velocidad, optimizando los tiempos de respuesta.</p>
+</li>
+</ul>
+<h3 id="b-autenticacion-continua-json-web-tokens---jwt">B. Autenticacion Continua (JSON Web Tokens - JWT)</h3>
+<p>Se elimino la necesidad de solicitar el ID del usuario en el cuerpo de las peticiones HTTP. En su lugar, el sistema emite un JWT tras el inicio de sesion. Este token almacena temporalmente y de forma segura (firmado digitalmente) el ID y el Rol del usuario en su carga util (Payload). El backend extrae esta informacion directamente de la cabecera HTTP (Bearer Token), haciendo la aplicacion &quot;Stateless&quot; (sin estado) y cerrando vulnerabilidades criticas de suplantacion de identidad.</p>
+<h3 id="c-proteccion-de-credenciales-bcrypt">C. Proteccion de Credenciales (BCrypt)</h3>
+<p>Las contrasenas jamas se almacenan en texto plano. Se implemento el algoritmo BCrypt, el cual aplica un &quot;Salt&quot; automatico y un factor de trabajo que ralentiza el procesamiento intencionalmente. Esto mitiga ataques de fuerza bruta y de tablas precalculadas en caso de que la base de datos sea comprometida.</p>
+<h3 id="d-controladores-sin-capa-de-repositorio">D. Controladores sin Capa de Repositorio</h3>
+<p>Se inyecto el contexto de base de datos (AppDbContext) y la conexion de Dapper directamente en los controladores. Para operaciones CRUD basicas, crear una interfaz de repositorio adicional solo anade sobreingenieria y complejidad innecesaria. El patron Repositorio ya esta implementado internamente por EF Core mediante los DbSet.</p>
+<h2 id="2-requisitos-previos">2. Requisitos Previos</h2>
+<p>Para ejecutar este proyecto en su maquina local, necesitara lo siguiente:</p>
+<ul>
+<li><p>.NET 8 SDK (o superior) instalado.</p>
+</li>
+<li><p>SQL Server (Developer, Express o LocalDB) en ejecucion.</p>
+</li>
+<li><p>Visual Studio 2022 o 2026, Visual Studio Code o JetBrains Rider.</p>
+</li>
+</ul>
+<h2 id="3-instalacion-de-dependencias-paquetes-nuget">3. Instalacion de Dependencias (Paquetes NuGet)</h2>
+<p>Si esta construyendo el proyecto desde cero, necesitara instalar las siguientes librerias. Abra la &quot;Consola del Administrador de Paquetes&quot; y ejecute los siguientes comandos:</p>
+<ul>
+<li><p>Entity Framework Core (Para ORM y base de datos SQL Server):
+<code>Install-Package Microsoft.EntityFrameworkCore.SqlServer</code>
+<code>Install-Package Microsoft.EntityFrameworkCore.Tools</code></p>
+</li>
+<li><p>Dapper (Para consultas de lectura de alto rendimiento):
+<code>Install-Package Dapper</code>
+<code>Install-Package Microsoft.Data.SqlClient</code></p>
+</li>
+<li><p>Seguridad y JWT (Para emitir y validar tokens):
+<code>Install-Package Microsoft.AspNetCore.Authentication.JwtBearer</code></p>
+</li>
+<li><p>BCrypt (Para el hashing seguro de contrasenas):
+<code>Install-Package BCrypt.Net-Next</code></p>
+</li>
+<li><p>Swagger (Para documentar la API y realizar pruebas visuales, usualmente incluido por defecto, pero actualizable asi):
+<code>Install-Package Swashbuckle.AspNetCore</code></p>
+</li>
+</ul>
+<h2 id="4-instrucciones-de-configuracion-y-ejecucion">4. Instrucciones de Configuracion y Ejecucion</h2>
+<h3 id="paso-1-configurar-la-base-de-datos">Paso 1: Configurar la Base de Datos</h3>
+<ol>
+<li><p>Abra el archivo <a href="https://github.com/dabc312GitHub/CarritoDeComprasJWT/blob/master/CarritoDeComprasJWT/appsettings.json"><code>appsettings.json</code></a></p>
+</li>
+<li><p>Localice la seccion <code>ConnectionStrings</code> y modifique el valor de <code>DefaultConnection</code> para que coincida con su servidor SQL local. Por ejemplo, cambie <code>Server=localhost</code> por el nombre de su instancia si es diferente.</p>
+</li>
+</ol>
+<h3 id="paso-2-generar-la-migracion">Paso 2: Generar la Migracion</h3>
+<p>La aplicacion utiliza Code-First. La estructura de la base de datos esta definida en las clases de C#.</p>
+<ol>
+<li><p>Abra la &quot;Consola del Administrador de Paquetes&quot;.</p>
+</li>
+<li><p>Ejecute el siguiente comando para generar el archivo de migracion:
+<code>Add-Migration Inicial</code>
+Nota: Verificara que se creo una carpeta llamada &quot;Migrations&quot; en su proyecto.</p>
+</li>
+</ol>
+<h3 id="paso-3-ejecutar-la-aplicacion">Paso 3: Ejecutar la Aplicacion</h3>
+<p>Pulse el boton &quot;Iniciar&quot; (F5) en su editor.
+El archivo <code>Program.cs</code> contiene una instruccion especial (<code>context.Database.Migrate();</code>) que detectara la migracion pendiente y creara la base de datos en SQL Server automaticamente. Ademas, insertara productos de prueba y los roles predeterminados.</p>
+<h2 id="5-guia-de-pruebas-con-swagger">5. Guia de Pruebas con Swagger</h2>
+<p>Una vez que el navegador abra la interfaz de Swagger, siga este flujo secuencial para probar la seguridad y el carrito:</p>
+<h3 id="1-registrar-un-usuario">1. Registrar un Usuario</h3>
+<ul>
+<li><p>Navegue al endpoint <code>POST /api/auth/registro</code>.</p>
+</li>
+<li><p>En el cuerpo de la peticion (Body), ingrese un correo electronico valido, una contrasena de su eleccion y establezca <code>RolId</code> en 1 (que corresponde al rol de Cliente).</p>
+</li>
+<li><p>Ejecute la peticion y espere la respuesta de exito.</p>
+</li>
+</ul>
+<h3 id="2-iniciar-sesion-obtener-el-token">2. Iniciar Sesion (Obtener el Token)</h3>
+<ul>
+<li><p>Navegue al endpoint <code>POST /api/auth/login</code>.</p>
+</li>
+<li><p>Ingrese el mismo correo y contrasena que acaba de registrar.</p>
+</li>
+<li><p>Al ejecutar, el servidor le devolvera un objeto JSON que contiene una cadena de texto larga. Este es su JWT. Copie UNICAMENTE el valor del token (sin comillas).</p>
+</li>
+</ul>
+<h3 id="3-autorizar-la-interfaz-de-swagger">3. Autorizar la Interfaz de Swagger</h3>
+<ul>
+<li><p>Desplacese a la parte superior de la pagina de Swagger y haga clic en el boton que dice &quot;Authorize&quot;.</p>
+</li>
+<li><p>En el cuadro de texto que aparece, escriba la palabra <code>Bearer</code>, un espacio en blanco, y luego pegue su token.
+Ejemplo: <code>Bearer eyJhbGciOiJIUzI1Ni...</code></p>
+</li>
+<li><p>Haga clic en &quot;Authorize&quot; y luego cierre la ventana. Swagger ahora adjuntara este pase de seguridad a todas sus peticiones futuras.</p>
+</li>
+</ul>
+<h3 id="4-operar-el-carrito-de-compras">4. Operar el Carrito de Compras</h3>
+<ul>
+<li><p>Localice el endpoint <code>POST /api/carrito/agregar</code>. Notara que no se le solicita su ID de usuario, unicamente el <code>ProductoId</code> y la <code>Cantidad</code>. Ingrese <code>ProductoId: 1</code> y <code>Cantidad: 2</code> y ejecute.</p>
+</li>
+<li><p>Localice el endpoint <code>GET /api/carrito/mis-items</code> y ejecutelo. El servidor reconocera quien es usted mediante el Token y le devolvera el calculo total de sus productos utilizando Dapper.</p>
+</li>
+<li><p>Si intenta ejecutar estos ultimos pasos sin haber autorizado Swagger, recibira un error &quot;401 Unauthorized&quot;.</p>
+</li>
+</ul>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/dabc312GitHub/CarritoDeComprasJWT/blob/master/README.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,306 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Interfaces.IAuthService
+  commentId: T:Carrito.Core.Interfaces.IAuthService
+  id: IAuthService
+  parent: Carrito.Core.Interfaces
+  children:
+  - Carrito.Core.Interfaces.IAuthService.LoginAsync(System.String,System.String)
+  - Carrito.Core.Interfaces.IAuthService.RegistrarUsuarioAsync(System.String,System.String,System.Int32)
+  langs:
+  - csharp
+  - vb
+  name: IAuthService
+  nameWithType: IAuthService
+  fullName: Carrito.Core.Interfaces.IAuthService
+  type: Interface
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IAuthService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: IAuthService
+    path: Carrito.Core/Interfaces/IAuthService.cs
+    startLine: 6
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: public interface IAuthService
+    content.vb: Public Interface IAuthService
+  derivedClasses:
+  - Carrito.Infrastructure.Services.AuthService
+- uid: Carrito.Core.Interfaces.IAuthService.RegistrarUsuarioAsync(System.String,System.String,System.Int32)
+  commentId: M:Carrito.Core.Interfaces.IAuthService.RegistrarUsuarioAsync(System.String,System.String,System.Int32)
+  id: RegistrarUsuarioAsync(System.String,System.String,System.Int32)
+  parent: Carrito.Core.Interfaces.IAuthService
+  langs:
+  - csharp
+  - vb
+  name: RegistrarUsuarioAsync(string, string, int)
+  nameWithType: IAuthService.RegistrarUsuarioAsync(string, string, int)
+  fullName: Carrito.Core.Interfaces.IAuthService.RegistrarUsuarioAsync(string, string, int)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IAuthService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: RegistrarUsuarioAsync
+    path: Carrito.Core/Interfaces/IAuthService.cs
+    startLine: 8
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<bool> RegistrarUsuarioAsync(string email, string password, int rolId)
+    parameters:
+    - id: email
+      type: System.String
+    - id: password
+      type: System.String
+    - id: rolId
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Function RegistrarUsuarioAsync(email As String, password As String, rolId As Integer) As Task(Of Boolean)
+  overload: Carrito.Core.Interfaces.IAuthService.RegistrarUsuarioAsync*
+  nameWithType.vb: IAuthService.RegistrarUsuarioAsync(String, String, Integer)
+  fullName.vb: Carrito.Core.Interfaces.IAuthService.RegistrarUsuarioAsync(String, String, Integer)
+  name.vb: RegistrarUsuarioAsync(String, String, Integer)
+- uid: Carrito.Core.Interfaces.IAuthService.LoginAsync(System.String,System.String)
+  commentId: M:Carrito.Core.Interfaces.IAuthService.LoginAsync(System.String,System.String)
+  id: LoginAsync(System.String,System.String)
+  parent: Carrito.Core.Interfaces.IAuthService
+  langs:
+  - csharp
+  - vb
+  name: LoginAsync(string, string)
+  nameWithType: IAuthService.LoginAsync(string, string)
+  fullName: Carrito.Core.Interfaces.IAuthService.LoginAsync(string, string)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IAuthService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: LoginAsync
+    path: Carrito.Core/Interfaces/IAuthService.cs
+    startLine: 9
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<string?> LoginAsync(string email, string password)
+    parameters:
+    - id: email
+      type: System.String
+    - id: password
+      type: System.String
+    return:
+      type: System.Threading.Tasks.Task{System.String}
+    content.vb: Function LoginAsync(email As String, password As String) As Task(Of String)
+  overload: Carrito.Core.Interfaces.IAuthService.LoginAsync*
+  nameWithType.vb: IAuthService.LoginAsync(String, String)
+  fullName.vb: Carrito.Core.Interfaces.IAuthService.LoginAsync(String, String)
+  name.vb: LoginAsync(String, String)
+references:
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+- uid: Carrito.Core.Interfaces.IAuthService.RegistrarUsuarioAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IAuthService.RegistrarUsuarioAsync
+  href: Carrito.Core.Interfaces.IAuthService.html#Carrito_Core_Interfaces_IAuthService_RegistrarUsuarioAsync_System_String_System_String_System_Int32_
+  name: RegistrarUsuarioAsync
+  nameWithType: IAuthService.RegistrarUsuarioAsync
+  fullName: Carrito.Core.Interfaces.IAuthService.RegistrarUsuarioAsync
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Threading.Tasks.Task{System.Boolean}
+  commentId: T:System.Threading.Tasks.Task{System.Boolean}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<bool>
+  nameWithType: Task<bool>
+  fullName: System.Threading.Tasks.Task<bool>
+  nameWithType.vb: Task(Of Boolean)
+  fullName.vb: System.Threading.Tasks.Task(Of Boolean)
+  name.vb: Task(Of Boolean)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: Carrito.Core.Interfaces.IAuthService.LoginAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IAuthService.LoginAsync
+  href: Carrito.Core.Interfaces.IAuthService.html#Carrito_Core_Interfaces_IAuthService_LoginAsync_System_String_System_String_
+  name: LoginAsync
+  nameWithType: IAuthService.LoginAsync
+  fullName: Carrito.Core.Interfaces.IAuthService.LoginAsync
+- uid: System.Threading.Tasks.Task{System.String}
+  commentId: T:System.Threading.Tasks.Task{System.String}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<string>
+  nameWithType: Task<string>
+  fullName: System.Threading.Tasks.Task<string>
+  nameWithType.vb: Task(Of String)
+  fullName.vb: System.Threading.Tasks.Task(Of String)
+  name.vb: Task(Of String)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.String
+    name: string
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.String
+    name: String
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.string
+  - name: )

@@ -1,0 +1,107 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Interfaces.IFacturaService
+  commentId: T:Carrito.Core.Interfaces.IFacturaService
+  id: IFacturaService
+  parent: Carrito.Core.Interfaces
+  children:
+  - Carrito.Core.Interfaces.IFacturaService.GenerarNumeroFactura
+  langs:
+  - csharp
+  - vb
+  name: IFacturaService
+  nameWithType: IFacturaService
+  fullName: Carrito.Core.Interfaces.IFacturaService
+  type: Interface
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IFacturaService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: IFacturaService
+    path: Carrito.Core/Interfaces/IFacturaService.cs
+    startLine: 6
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: public interface IFacturaService
+    content.vb: Public Interface IFacturaService
+  derivedClasses:
+  - Carrito.Infrastructure.Services.FacturaService
+- uid: Carrito.Core.Interfaces.IFacturaService.GenerarNumeroFactura
+  commentId: M:Carrito.Core.Interfaces.IFacturaService.GenerarNumeroFactura
+  id: GenerarNumeroFactura
+  parent: Carrito.Core.Interfaces.IFacturaService
+  langs:
+  - csharp
+  - vb
+  name: GenerarNumeroFactura()
+  nameWithType: IFacturaService.GenerarNumeroFactura()
+  fullName: Carrito.Core.Interfaces.IFacturaService.GenerarNumeroFactura()
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IFacturaService.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: GenerarNumeroFactura
+    path: Carrito.Core/Interfaces/IFacturaService.cs
+    startLine: 8
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: string GenerarNumeroFactura()
+    return:
+      type: System.String
+    content.vb: Function GenerarNumeroFactura() As String
+  overload: Carrito.Core.Interfaces.IFacturaService.GenerarNumeroFactura*
+references:
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+- uid: Carrito.Core.Interfaces.IFacturaService.GenerarNumeroFactura*
+  commentId: Overload:Carrito.Core.Interfaces.IFacturaService.GenerarNumeroFactura
+  href: Carrito.Core.Interfaces.IFacturaService.html#Carrito_Core_Interfaces_IFacturaService_GenerarNumeroFactura
+  name: GenerarNumeroFactura
+  nameWithType: IFacturaService.GenerarNumeroFactura
+  fullName: Carrito.Core.Interfaces.IFacturaService.GenerarNumeroFactura
+- uid: System.String
+  commentId: T:System.String
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.string
+  name: string
+  nameWithType: string
+  fullName: string
+  nameWithType.vb: String
+  fullName.vb: String
+  name.vb: String
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

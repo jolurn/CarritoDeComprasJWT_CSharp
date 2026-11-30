@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: CarritoDeComprasJWT.Migrations
+  commentId: N:CarritoDeComprasJWT.Migrations
+  id: CarritoDeComprasJWT.Migrations
+  children:
+  - CarritoDeComprasJWT.Migrations.Inicial
+  langs:
+  - csharp
+  - vb
+  name: CarritoDeComprasJWT.Migrations
+  nameWithType: CarritoDeComprasJWT.Migrations
+  fullName: CarritoDeComprasJWT.Migrations
+  type: Namespace
+  assemblies:
+  - CarritoDeComprasJWT
+references:
+- uid: CarritoDeComprasJWT.Migrations.Inicial
+  commentId: T:CarritoDeComprasJWT.Migrations.Inicial
+  href: CarritoDeComprasJWT.Migrations.Inicial.html
+  name: Inicial
+  nameWithType: Inicial
+  fullName: CarritoDeComprasJWT.Migrations.Inicial

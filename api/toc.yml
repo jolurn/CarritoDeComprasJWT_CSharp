@@ -1,0 +1,171 @@
+### YamlMime:TableOfContent
+items:
+- uid: Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  type: Namespace
+  items:
+  - uid: Carrito.Core.Interfaces.IAuthService
+    name: IAuthService
+    type: Interface
+  - uid: Carrito.Core.Interfaces.ICarritoRepository
+    name: ICarritoRepository
+    type: Interface
+  - uid: Carrito.Core.Interfaces.ICarritoService
+    name: ICarritoService
+    type: Interface
+  - uid: Carrito.Core.Interfaces.ICategoriaRepository
+    name: ICategoriaRepository
+    type: Interface
+  - uid: Carrito.Core.Interfaces.IEstadisticasService
+    name: IEstadisticasService
+    type: Interface
+  - uid: Carrito.Core.Interfaces.IFacturaService
+    name: IFacturaService
+    type: Interface
+  - uid: Carrito.Core.Interfaces.IPasarelaPago
+    name: IPasarelaPago
+    type: Interface
+  - uid: Carrito.Core.Interfaces.IProductoRepository
+    name: IProductoRepository
+    type: Interface
+  - uid: Carrito.Core.Interfaces.IRolRepository
+    name: IRolRepository
+    type: Interface
+- uid: Carrito.Core.Models
+  name: Carrito.Core.Models
+  type: Namespace
+  items:
+  - uid: Carrito.Core.Models.Carrito
+    name: Carrito
+    type: Class
+  - uid: Carrito.Core.Models.CarritoItem
+    name: CarritoItem
+    type: Class
+  - uid: Carrito.Core.Models.Categoria
+    name: Categoria
+    type: Class
+  - uid: Carrito.Core.Models.Producto
+    name: Producto
+    type: Class
+  - uid: Carrito.Core.Models.Rol
+    name: Rol
+    type: Class
+  - uid: Carrito.Core.Models.Usuario
+    name: Usuario
+    type: Class
+- uid: Carrito.Infrastructure.Data
+  name: Carrito.Infrastructure.Data
+  type: Namespace
+  items:
+  - uid: Carrito.Infrastructure.Data.AppDbContext
+    name: AppDbContext
+    type: Class
+- uid: Carrito.Infrastructure.Migrations
+  name: Carrito.Infrastructure.Migrations
+  type: Namespace
+  items:
+  - uid: Carrito.Infrastructure.Migrations.AgregarCategoria
+    name: AgregarCategoria
+    type: Class
+  - uid: Carrito.Infrastructure.Migrations.SoftDeleteRol
+    name: SoftDeleteRol
+    type: Class
+- uid: Carrito.Infrastructure.Repositories
+  name: Carrito.Infrastructure.Repositories
+  type: Namespace
+  items:
+  - uid: Carrito.Infrastructure.Repositories.CarritoRepository
+    name: CarritoRepository
+    type: Class
+  - uid: Carrito.Infrastructure.Repositories.CategoriaRepository
+    name: CategoriaRepository
+    type: Class
+  - uid: Carrito.Infrastructure.Repositories.ProductoRepository
+    name: ProductoRepository
+    type: Class
+  - uid: Carrito.Infrastructure.Repositories.RolRepository
+    name: RolRepository
+    type: Class
+- uid: Carrito.Infrastructure.Services
+  name: Carrito.Infrastructure.Services
+  type: Namespace
+  items:
+  - uid: Carrito.Infrastructure.Services.AuthService
+    name: AuthService
+    type: Class
+  - uid: Carrito.Infrastructure.Services.CarritoService
+    name: CarritoService
+    type: Class
+  - uid: Carrito.Infrastructure.Services.EstadisticasService
+    name: EstadisticasService
+    type: Class
+  - uid: Carrito.Infrastructure.Services.FacturaService
+    name: FacturaService
+    type: Class
+  - uid: Carrito.Infrastructure.Services.PagoTarjetaService
+    name: PagoTarjetaService
+    type: Class
+  - uid: Carrito.Infrastructure.Services.PagoYapeService
+    name: PagoYapeService
+    type: Class
+- uid: CarritoDeComprasJWT.Controllers
+  name: CarritoDeComprasJWT.Controllers
+  type: Namespace
+  items:
+  - uid: CarritoDeComprasJWT.Controllers.AuthController
+    name: AuthController
+    type: Class
+  - uid: CarritoDeComprasJWT.Controllers.CarritoController
+    name: CarritoController
+    type: Class
+  - uid: CarritoDeComprasJWT.Controllers.CategoriasController
+    name: CategoriasController
+    type: Class
+  - uid: CarritoDeComprasJWT.Controllers.ProductosController
+    name: ProductosController
+    type: Class
+  - uid: CarritoDeComprasJWT.Controllers.RolesController
+    name: RolesController
+    type: Class
+- uid: CarritoDeComprasJWT.DTOs
+  name: CarritoDeComprasJWT.DTOs
+  type: Namespace
+  items:
+  - uid: CarritoDeComprasJWT.DTOs.ActualizarItemDTO
+    name: ActualizarItemDTO
+    type: Class
+  - uid: CarritoDeComprasJWT.DTOs.AgregarItemDTO
+    name: AgregarItemDTO
+    type: Class
+  - uid: CarritoDeComprasJWT.DTOs.CarritoVistaDTO
+    name: CarritoVistaDTO
+    type: Class
+  - uid: CarritoDeComprasJWT.DTOs.CategoriaCreateDTO
+    name: CategoriaCreateDTO
+    type: Class
+  - uid: CarritoDeComprasJWT.DTOs.CategoriaReadDTO
+    name: CategoriaReadDTO
+    type: Class
+  - uid: CarritoDeComprasJWT.DTOs.LoginDTO
+    name: LoginDTO
+    type: Class
+  - uid: CarritoDeComprasJWT.DTOs.ProductoDTO
+    name: ProductoDTO
+    type: Class
+  - uid: CarritoDeComprasJWT.DTOs.RegistroDTO
+    name: RegistroDTO
+    type: Class
+  - uid: CarritoDeComprasJWT.DTOs.RolCreateDTO
+    name: RolCreateDTO
+    type: Class
+  - uid: CarritoDeComprasJWT.DTOs.RolReadDTO
+    name: RolReadDTO
+    type: Class
+- uid: CarritoDeComprasJWT.Migrations
+  name: CarritoDeComprasJWT.Migrations
+  type: Namespace
+  items:
+  - uid: CarritoDeComprasJWT.Migrations.Inicial
+    name: Inicial
+    type: Class
+memberLayout: SamePage

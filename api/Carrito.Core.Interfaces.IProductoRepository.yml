@@ -1,0 +1,295 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Interfaces.IProductoRepository
+  commentId: T:Carrito.Core.Interfaces.IProductoRepository
+  id: IProductoRepository
+  parent: Carrito.Core.Interfaces
+  children:
+  - Carrito.Core.Interfaces.IProductoRepository.EliminarProductoAsync(System.Int32)
+  - Carrito.Core.Interfaces.IProductoRepository.ObtenerCatalogoAsync
+  langs:
+  - csharp
+  - vb
+  name: IProductoRepository
+  nameWithType: IProductoRepository
+  fullName: Carrito.Core.Interfaces.IProductoRepository
+  type: Interface
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IProductoRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: IProductoRepository
+    path: Carrito.Core/Interfaces/IProductoRepository.cs
+    startLine: 7
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: public interface IProductoRepository
+    content.vb: Public Interface IProductoRepository
+  derivedClasses:
+  - Carrito.Infrastructure.Repositories.ProductoRepository
+- uid: Carrito.Core.Interfaces.IProductoRepository.ObtenerCatalogoAsync
+  commentId: M:Carrito.Core.Interfaces.IProductoRepository.ObtenerCatalogoAsync
+  id: ObtenerCatalogoAsync
+  parent: Carrito.Core.Interfaces.IProductoRepository
+  langs:
+  - csharp
+  - vb
+  name: ObtenerCatalogoAsync()
+  nameWithType: IProductoRepository.ObtenerCatalogoAsync()
+  fullName: Carrito.Core.Interfaces.IProductoRepository.ObtenerCatalogoAsync()
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IProductoRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: ObtenerCatalogoAsync
+    path: Carrito.Core/Interfaces/IProductoRepository.cs
+    startLine: 9
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<IEnumerable<Producto>> ObtenerCatalogoAsync()
+    return:
+      type: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{Carrito.Core.Models.Producto}}
+    content.vb: Function ObtenerCatalogoAsync() As Task(Of IEnumerable(Of Producto))
+  overload: Carrito.Core.Interfaces.IProductoRepository.ObtenerCatalogoAsync*
+- uid: Carrito.Core.Interfaces.IProductoRepository.EliminarProductoAsync(System.Int32)
+  commentId: M:Carrito.Core.Interfaces.IProductoRepository.EliminarProductoAsync(System.Int32)
+  id: EliminarProductoAsync(System.Int32)
+  parent: Carrito.Core.Interfaces.IProductoRepository
+  langs:
+  - csharp
+  - vb
+  name: EliminarProductoAsync(int)
+  nameWithType: IProductoRepository.EliminarProductoAsync(int)
+  fullName: Carrito.Core.Interfaces.IProductoRepository.EliminarProductoAsync(int)
+  type: Method
+  source:
+    remote:
+      path: Carrito.Core/Interfaces/IProductoRepository.cs
+      branch: master
+      repo: https://github.com/dabc312GitHub/CarritoDeComprasJWT
+    id: EliminarProductoAsync
+    path: Carrito.Core/Interfaces/IProductoRepository.cs
+    startLine: 10
+  assemblies:
+  - Carrito.Core
+  namespace: Carrito.Core.Interfaces
+  syntax:
+    content: Task<bool> EliminarProductoAsync(int id)
+    parameters:
+    - id: id
+      type: System.Int32
+    return:
+      type: System.Threading.Tasks.Task{System.Boolean}
+    content.vb: Function EliminarProductoAsync(id As Integer) As Task(Of Boolean)
+  overload: Carrito.Core.Interfaces.IProductoRepository.EliminarProductoAsync*
+  nameWithType.vb: IProductoRepository.EliminarProductoAsync(Integer)
+  fullName.vb: Carrito.Core.Interfaces.IProductoRepository.EliminarProductoAsync(Integer)
+  name.vb: EliminarProductoAsync(Integer)
+references:
+- uid: Carrito.Core.Interfaces
+  commentId: N:Carrito.Core.Interfaces
+  name: Carrito.Core.Interfaces
+  nameWithType: Carrito.Core.Interfaces
+  fullName: Carrito.Core.Interfaces
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Interfaces
+    name: Interfaces
+- uid: Carrito.Core.Interfaces.IProductoRepository.ObtenerCatalogoAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IProductoRepository.ObtenerCatalogoAsync
+  href: Carrito.Core.Interfaces.IProductoRepository.html#Carrito_Core_Interfaces_IProductoRepository_ObtenerCatalogoAsync
+  name: ObtenerCatalogoAsync
+  nameWithType: IProductoRepository.ObtenerCatalogoAsync
+  fullName: Carrito.Core.Interfaces.IProductoRepository.ObtenerCatalogoAsync
+- uid: System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{Carrito.Core.Models.Producto}}
+  commentId: T:System.Threading.Tasks.Task{System.Collections.Generic.IEnumerable{Carrito.Core.Models.Producto}}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<IEnumerable<Producto>>
+  nameWithType: Task<IEnumerable<Producto>>
+  fullName: System.Threading.Tasks.Task<System.Collections.Generic.IEnumerable<Carrito.Core.Models.Producto>>
+  nameWithType.vb: Task(Of IEnumerable(Of Producto))
+  fullName.vb: System.Threading.Tasks.Task(Of System.Collections.Generic.IEnumerable(Of Carrito.Core.Models.Producto))
+  name.vb: Task(Of IEnumerable(Of Producto))
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: <
+  - uid: Carrito.Core.Models.Producto
+    name: Producto
+    href: Carrito.Core.Models.Producto.html
+  - name: '>'
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Collections.Generic.IEnumerable`1
+    name: IEnumerable
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.collections.generic.ienumerable-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: Carrito.Core.Models.Producto
+    name: Producto
+    href: Carrito.Core.Models.Producto.html
+  - name: )
+  - name: )
+- uid: System.Threading.Tasks.Task`1
+  commentId: T:System.Threading.Tasks.Task`1
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<TResult>
+  nameWithType: Task<TResult>
+  fullName: System.Threading.Tasks.Task<TResult>
+  nameWithType.vb: Task(Of TResult)
+  fullName.vb: System.Threading.Tasks.Task(Of TResult)
+  name.vb: Task(Of TResult)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - name: TResult
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - name: TResult
+  - name: )
+- uid: System.Threading.Tasks
+  commentId: N:System.Threading.Tasks
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System.Threading.Tasks
+  nameWithType: System.Threading.Tasks
+  fullName: System.Threading.Tasks
+  spec.csharp:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+  spec.vb:
+  - uid: System
+    name: System
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system
+  - name: .
+  - uid: System.Threading
+    name: Threading
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading
+  - name: .
+  - uid: System.Threading.Tasks
+    name: Tasks
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks
+- uid: Carrito.Core.Interfaces.IProductoRepository.EliminarProductoAsync*
+  commentId: Overload:Carrito.Core.Interfaces.IProductoRepository.EliminarProductoAsync
+  href: Carrito.Core.Interfaces.IProductoRepository.html#Carrito_Core_Interfaces_IProductoRepository_EliminarProductoAsync_System_Int32_
+  name: EliminarProductoAsync
+  nameWithType: IProductoRepository.EliminarProductoAsync
+  fullName: Carrito.Core.Interfaces.IProductoRepository.EliminarProductoAsync
+- uid: System.Int32
+  commentId: T:System.Int32
+  parent: System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system.int32
+  name: int
+  nameWithType: int
+  fullName: int
+  nameWithType.vb: Integer
+  fullName.vb: Integer
+  name.vb: Integer
+- uid: System.Threading.Tasks.Task{System.Boolean}
+  commentId: T:System.Threading.Tasks.Task{System.Boolean}
+  parent: System.Threading.Tasks
+  definition: System.Threading.Tasks.Task`1
+  href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  name: Task<bool>
+  nameWithType: Task<bool>
+  fullName: System.Threading.Tasks.Task<bool>
+  nameWithType.vb: Task(Of Boolean)
+  fullName.vb: System.Threading.Tasks.Task(Of Boolean)
+  name.vb: Task(Of Boolean)
+  spec.csharp:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: <
+  - uid: System.Boolean
+    name: bool
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: '>'
+  spec.vb:
+  - uid: System.Threading.Tasks.Task`1
+    name: Task
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1
+  - name: (
+  - name: Of
+  - name: " "
+  - uid: System.Boolean
+    name: Boolean
+    isExternal: true
+    href: https://learn.microsoft.com/dotnet/api/system.boolean
+  - name: )
+- uid: System
+  commentId: N:System
+  isExternal: true
+  href: https://learn.microsoft.com/dotnet/api/system
+  name: System
+  nameWithType: System
+  fullName: System

@@ -1,0 +1,51 @@
+### YamlMime:ManagedReference
+items:
+- uid: CarritoDeComprasJWT.Controllers
+  commentId: N:CarritoDeComprasJWT.Controllers
+  id: CarritoDeComprasJWT.Controllers
+  children:
+  - CarritoDeComprasJWT.Controllers.AuthController
+  - CarritoDeComprasJWT.Controllers.CarritoController
+  - CarritoDeComprasJWT.Controllers.CategoriasController
+  - CarritoDeComprasJWT.Controllers.ProductosController
+  - CarritoDeComprasJWT.Controllers.RolesController
+  langs:
+  - csharp
+  - vb
+  name: CarritoDeComprasJWT.Controllers
+  nameWithType: CarritoDeComprasJWT.Controllers
+  fullName: CarritoDeComprasJWT.Controllers
+  type: Namespace
+  assemblies:
+  - CarritoDeComprasJWT
+references:
+- uid: CarritoDeComprasJWT.Controllers.AuthController
+  commentId: T:CarritoDeComprasJWT.Controllers.AuthController
+  href: CarritoDeComprasJWT.Controllers.AuthController.html
+  name: AuthController
+  nameWithType: AuthController
+  fullName: CarritoDeComprasJWT.Controllers.AuthController
+- uid: CarritoDeComprasJWT.Controllers.CarritoController
+  commentId: T:CarritoDeComprasJWT.Controllers.CarritoController
+  href: CarritoDeComprasJWT.Controllers.CarritoController.html
+  name: CarritoController
+  nameWithType: CarritoController
+  fullName: CarritoDeComprasJWT.Controllers.CarritoController
+- uid: CarritoDeComprasJWT.Controllers.CategoriasController
+  commentId: T:CarritoDeComprasJWT.Controllers.CategoriasController
+  href: CarritoDeComprasJWT.Controllers.CategoriasController.html
+  name: CategoriasController
+  nameWithType: CategoriasController
+  fullName: CarritoDeComprasJWT.Controllers.CategoriasController
+- uid: CarritoDeComprasJWT.Controllers.ProductosController
+  commentId: T:CarritoDeComprasJWT.Controllers.ProductosController
+  href: CarritoDeComprasJWT.Controllers.ProductosController.html
+  name: ProductosController
+  nameWithType: ProductosController
+  fullName: CarritoDeComprasJWT.Controllers.ProductosController
+- uid: CarritoDeComprasJWT.Controllers.RolesController
+  commentId: T:CarritoDeComprasJWT.Controllers.RolesController
+  href: CarritoDeComprasJWT.Controllers.RolesController.html
+  name: RolesController
+  nameWithType: RolesController
+  fullName: CarritoDeComprasJWT.Controllers.RolesController

@@ -1,0 +1,87 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Core.Models
+  commentId: N:Carrito.Core.Models
+  id: Carrito.Core.Models
+  children:
+  - Carrito.Core.Models.Carrito
+  - Carrito.Core.Models.CarritoItem
+  - Carrito.Core.Models.Categoria
+  - Carrito.Core.Models.Producto
+  - Carrito.Core.Models.Rol
+  - Carrito.Core.Models.Usuario
+  langs:
+  - csharp
+  - vb
+  name: Carrito.Core.Models
+  nameWithType: Carrito.Core.Models
+  fullName: Carrito.Core.Models
+  type: Namespace
+  assemblies:
+  - Carrito.Core
+references:
+- uid: Carrito.Core.Models.Carrito
+  commentId: T:Carrito.Core.Models.Carrito
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.Carrito.html
+  name: Carrito
+  nameWithType: Carrito
+  fullName: Carrito.Core.Models.Carrito
+- uid: Carrito.Core.Models.CarritoItem
+  commentId: T:Carrito.Core.Models.CarritoItem
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.CarritoItem.html
+  name: CarritoItem
+  nameWithType: CarritoItem
+  fullName: Carrito.Core.Models.CarritoItem
+- uid: Carrito.Core.Models.Categoria
+  commentId: T:Carrito.Core.Models.Categoria
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.Categoria.html
+  name: Categoria
+  nameWithType: Categoria
+  fullName: Carrito.Core.Models.Categoria
+- uid: Carrito.Core.Models.Producto
+  commentId: T:Carrito.Core.Models.Producto
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.Producto.html
+  name: Producto
+  nameWithType: Producto
+  fullName: Carrito.Core.Models.Producto
+- uid: Carrito.Core.Models.Rol
+  commentId: T:Carrito.Core.Models.Rol
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.Rol.html
+  name: Rol
+  nameWithType: Rol
+  fullName: Carrito.Core.Models.Rol
+- uid: Carrito.Core.Models.Usuario
+  commentId: T:Carrito.Core.Models.Usuario
+  parent: Carrito.Core.Models
+  href: Carrito.Core.Models.Usuario.html
+  name: Usuario
+  nameWithType: Usuario
+  fullName: Carrito.Core.Models.Usuario
+- uid: Carrito.Core.Models
+  commentId: N:Carrito.Core.Models
+  name: Carrito.Core.Models
+  nameWithType: Carrito.Core.Models
+  fullName: Carrito.Core.Models
+  spec.csharp:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Models
+    name: Models
+  spec.vb:
+  - uid: Carrito
+    name: Carrito
+  - name: .
+  - uid: Carrito.Core
+    name: Core
+  - name: .
+  - uid: Carrito.Core.Models
+    name: Models

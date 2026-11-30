@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Carrito.Core/Carrito.Core.csproj" Id="e6d9ff02-44b3-429b-b8ab-497ee6253e8f" />
+  <Project Path="Carrito.Infrastructure/Carrito.Infrastructure.csproj" Id="73c08893-433e-4398-9b2e-dcbe38b81efb" />
+  <Project Path="CarritoDeComprasJWT/CarritoDeComprasJWT.csproj" />
+</Solution>

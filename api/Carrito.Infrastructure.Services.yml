@@ -1,0 +1,58 @@
+### YamlMime:ManagedReference
+items:
+- uid: Carrito.Infrastructure.Services
+  commentId: N:Carrito.Infrastructure.Services
+  id: Carrito.Infrastructure.Services
+  children:
+  - Carrito.Infrastructure.Services.AuthService
+  - Carrito.Infrastructure.Services.CarritoService
+  - Carrito.Infrastructure.Services.EstadisticasService
+  - Carrito.Infrastructure.Services.FacturaService
+  - Carrito.Infrastructure.Services.PagoTarjetaService
+  - Carrito.Infrastructure.Services.PagoYapeService
+  langs:
+  - csharp
+  - vb
+  name: Carrito.Infrastructure.Services
+  nameWithType: Carrito.Infrastructure.Services
+  fullName: Carrito.Infrastructure.Services
+  type: Namespace
+  assemblies:
+  - Carrito.Infrastructure
+references:
+- uid: Carrito.Infrastructure.Services.AuthService
+  commentId: T:Carrito.Infrastructure.Services.AuthService
+  href: Carrito.Infrastructure.Services.AuthService.html
+  name: AuthService
+  nameWithType: AuthService
+  fullName: Carrito.Infrastructure.Services.AuthService
+- uid: Carrito.Infrastructure.Services.CarritoService
+  commentId: T:Carrito.Infrastructure.Services.CarritoService
+  href: Carrito.Infrastructure.Services.CarritoService.html
+  name: CarritoService
+  nameWithType: CarritoService
+  fullName: Carrito.Infrastructure.Services.CarritoService
+- uid: Carrito.Infrastructure.Services.EstadisticasService
+  commentId: T:Carrito.Infrastructure.Services.EstadisticasService
+  href: Carrito.Infrastructure.Services.EstadisticasService.html
+  name: EstadisticasService
+  nameWithType: EstadisticasService
+  fullName: Carrito.Infrastructure.Services.EstadisticasService
+- uid: Carrito.Infrastructure.Services.FacturaService
+  commentId: T:Carrito.Infrastructure.Services.FacturaService
+  href: Carrito.Infrastructure.Services.FacturaService.html
+  name: FacturaService
+  nameWithType: FacturaService
+  fullName: Carrito.Infrastructure.Services.FacturaService
+- uid: Carrito.Infrastructure.Services.PagoTarjetaService
+  commentId: T:Carrito.Infrastructure.Services.PagoTarjetaService
+  href: Carrito.Infrastructure.Services.PagoTarjetaService.html
+  name: PagoTarjetaService
+  nameWithType: PagoTarjetaService
+  fullName: Carrito.Infrastructure.Services.PagoTarjetaService
+- uid: Carrito.Infrastructure.Services.PagoYapeService
+  commentId: T:Carrito.Infrastructure.Services.PagoYapeService
+  href: Carrito.Infrastructure.Services.PagoYapeService.html
+  name: PagoYapeService
+  nameWithType: PagoYapeService
+  fullName: Carrito.Infrastructure.Services.PagoYapeService
